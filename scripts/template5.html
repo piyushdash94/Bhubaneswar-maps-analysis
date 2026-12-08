@@ -331,7 +331,7 @@ a:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(
     <svg id="gaxis" viewBox="0 0 720 210" role="img" aria-label="Population of Bhubaneswar from 1948 to 2026 on a to-scale time axis, with key events marked"></svg>
     <div class="ctrl">
       <label for="gyr">Drag through the years</label>
-      <input type="range" id="gyr" min="0" max="24" step="1" value="24" aria-describedby="gout">
+      <input type="range" id="gyr" min="0" max="20" step="1" value="20" aria-describedby="gout">
     </div>
     <div class="gpanel">
       <div class="gtext" id="gout" aria-live="polite">
@@ -792,7 +792,7 @@ a:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(
   var svg=document.getElementById('gaxis');if(!svg)return;var NS='http://www.w3.org/2000/svg';
   var G=JSON.parse(document.getElementById('growdata').textContent);
   var W=720,H=210,ml=46,mr=16,mt=14,mb=58,x0=1948,x1=2026,ymax=12;
-  var ST=[1948,1954,1987,1990,1995,2000,2005,2009];for(var q=2010;q<=2026;q++)ST.push(q);
+  var ST=[1948,1954,1987,1990,1995,2000,2005,2009,2010,2015];for(var q=2016;q<=2026;q++)ST.push(q);
   function X(y){var n=ST.length-1,u=(W-ml-mr)/n;if(y<=ST[0])return ml;for(var i=0;i<n;i++){if(y<=ST[i+1])return ml+u*(i+(y-ST[i])/(ST[i+1]-ST[i]));}return W-mr;} function Y(v){return mt+(1-v/ymax)*(H-mt-mb);}
   function el(t,a,p){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);(p||svg).appendChild(e);return e;}
   function pop(y){var c=G.census,ks=Object.keys(c).map(Number).sort(function(a,b){return a-b;});
@@ -807,13 +807,13 @@ a:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(
   Object.keys(G.census).forEach(function(k){el('circle',{cx:X(+k),cy:Y(G.census[k]/1e5),r:4,fill:'#2f5d7c'});});
   var t=el('text',{x:ml+4,y:Y(11),'font-size':15,style:'fill:var(--muted)'});t.textContent='City population (lakh)';
   el('line',{x1:ml,x2:W-mr,y1:H-mb,y2:H-mb,style:'stroke:var(--ink)'});
-  el('rect',{x:ml,y:mt,width:X(2010)-ml,height:H-mb-mt,fill:'#8a6d0f',opacity:.07});
-  var ct=el('text',{x:(ml+X(2010))/2,y:mt+30,'text-anchor':'middle','font-size':13,style:'fill:var(--muted)'});ct.textContent='early years squeezed';
-  var ct2=el('text',{x:(X(2010)+W-mr)/2,y:H-mb-10,'text-anchor':'middle','font-size':13,style:'fill:var(--muted)'});ct2.textContent='one step per year';
+  el('rect',{x:ml,y:mt,width:X(2015)-ml,height:H-mb-mt,fill:'#8a6d0f',opacity:.07});
+  var ct=el('text',{x:(ml+X(2015))/2,y:mt+30,'text-anchor':'middle','font-size':13,style:'fill:var(--muted)'});ct.textContent='steps jump to the next picture';
+  var ct2=el('text',{x:(X(2015)+W-mr)/2,y:H-mb-10,'text-anchor':'middle','font-size':13,style:'fill:var(--muted)'});ct2.textContent='one step per year';
   ST.forEach(function(y){el('line',{x1:X(y),x2:X(y),y1:H-mb,y2:H-mb+5,style:'stroke:var(--ink)'});});
-  [[1948,'1948','start'],[1990,'1990'],[2010,'2010'],[2015,'2015'],[2020,'2020'],[2026,'2026','end']].forEach(function(a){var tt=el('text',{x:X(a[0]),y:H-mb+22,'text-anchor':a[2]||'middle','font-size':15,style:'fill:var(--ink)'});tt.textContent=a[1];});
+  [[1948,'1948','start'],[1990,'1990'],[2010,'2010'],[2020,'2020'],[2026,'2026','end']].forEach(function(a){var tt=el('text',{x:X(a[0]),y:H-mb+22,'text-anchor':a[2]||'middle','font-size':15,style:'fill:var(--ink)'});tt.textContent=a[1];});
   G.events.forEach(function(e){el('line',{x1:X(e[0]),x2:X(e[0]),y1:H-mb-6,y2:H-mb+36,stroke:/NH/.test(e[1])?'#ff8a3d':(e[0]>=2000?'#d9622b':'#8a6d0f'),'stroke-width':2});});
-  var tt2=el('text',{x:ml,y:H-6,'font-size':14,style:'fill:var(--muted)'});tt2.textContent='Ticks below the axis mark events (orange = highway). Time before 2010 is compressed.';
+  var tt2=el('text',{x:ml,y:H-6,'font-size':14,style:'fill:var(--muted)'});tt2.textContent='Ticks below the axis mark events (orange = highway). Shaded part: each step is a new picture, not a year.';
   var cur=el('line',{y1:mt,y2:H-mb+36,stroke:'#d9622b','stroke-width':3});var dot=el('circle',{r:7,fill:'#d9622b',stroke:'#fff','stroke-width':2});
   var inp=document.getElementById('gyr'),img=document.getElementById('gimgel'),none=document.getElementById('gnone'),cap=document.getElementById('gcap');
   function fmt(n){return n>=1e5?(n/1e5).toFixed(n>=1e6?1:1)+' lakh':Math.round(n/1000)+',000';}
