@@ -54,10 +54,10 @@ def boxpop(la,lo):
     w=_fb(lo-.0048,la-.0045,lo+.0048,la+.0045,transform=t).round_offsets().round_lengths();return float(a[w.row_off:w.row_off+w.height,w.col_off:w.col_off+w.width].clip(0).sum())
 boxes=[('Satya Vihar',20.3121,85.8678,'study'),('Old Town',20.2383,85.8317,'study'),('Saheed Nagar',20.2895,85.8485,'study'),('Nayapalli',20.2832,85.8187,'study'),('Sailashree Vihar',20.3325,85.8090,'study'),('Patia',20.3604,85.8248,'study'),
        ('Khandagiri',20.2661,85.7832,'ref'),('Sisupalgarh',20.2288,85.8527,'ref'),('Benupur',20.2806,85.9045,'ref'),('Kalyanpur',20.3733,85.8639,'ref'),
-       ('Laxmisagar',20.2685,85.8485,'hot'),('Badagada',20.2490,85.8505,'hot')]
+       ('Laxmisagar',20.2685,85.8485,'hot'),('Jagamara',20.2550,85.7975,'hot')]
 vals={n:boxpop(la,lo) for n,la,lo,k in boxes}
 fixed=[];obs=[]
-side={'Nayapalli':'L','Benupur':'B','Khandagiri':'B','Kalyanpur':'B','Sisupalgarh':'R','Laxmisagar':'L','Badagada':'R'}
+side={'Nayapalli':'L','Benupur':'B','Khandagiri':'L','Kalyanpur':'B','Sisupalgarh':'R','Laxmisagar':'L','Jagamara':'B'}
 for n,la,lo,k in boxes:
     bx0,by0=ML.rel([lo-.0048],[la-.0045]);bx1,by1=ML.rel([lo+.0048],[la+.0045]);h=n=='Satya Vihar';ref=k=='ref';hot=k=='hot'
     ax.add_patch(plt.Rectangle((bx0[0],by0[0]),bx1[0]-bx0[0],by1[0]-by0[0],fill=False,ec='#0b5d1e' if ref else ('#111'),ls='--' if ref else (':' if hot else '-'),lw=4 if h else (2.2),zorder=8,path_effects=[pe.withStroke(linewidth=7 if h else 4.5,foreground='white')]))
@@ -86,7 +86,7 @@ bx.set_yticks(range(len(order)));bx.set_yticklabels(order,fontsize=11.5)
 for lab in bx.get_yticklabels():
     if lab.get_text()=='Satya Vihar': lab.set_color(HOME);lab.set_fontweight('bold')
 bx.set_xlim(0,max(vals.values())*1.15);bx.set_xlabel('People in each 1 km² box, 2025 (modelled)',fontsize=12)
-bx.legend(handles=[Patch(color='#1a9850',label='Lower-density places, for comparison'),Patch(color='#5b6b7a',label='Areas compared in this report'),Patch(color='#a50026',label='Dense hotspots, for comparison'),Patch(color=HOME,label='Satya Vihar')],loc='lower right',frameon=False,fontsize=10.5)
+bx.legend(handles=[Patch(color='#1a9850',label='Lower-density places, for comparison'),Patch(color='#5b6b7a',label='Areas compared in this report'),Patch(color='#a50026',label='Dense places, for comparison'),Patch(color=HOME,label='Satya Vihar')],loc='lower right',frameon=False,fontsize=10.5)
 bx.set_title('From village edge to dense core',loc='left',fontsize=14)
 fig.savefig(O+'pop_density.png',bbox_inches='tight',pad_inches=.15);plt.close()
 json.dump(vals,open('/home/claude/pop/density_boxes.json','w'),indent=1)
