@@ -43,6 +43,10 @@ svg+= [f'<path d="{d}" fill="none" stroke="#000" stroke-opacity=".35" stroke-wid
 svg+= [f'<path d="{d}" fill="none" stroke="#000" stroke-opacity=".4" stroke-width="12" stroke-linecap="round"/><path d="{d}" fill="none" stroke="#ff8a3d" stroke-width="7" stroke-linecap="round"/>' for d in roads['trunk']]
 svg+= [f'<path d="{d}" fill="none" stroke="#062a4a" stroke-opacity=".5" stroke-width="10" stroke-linecap="round"/><path d="{d}" fill="none" stroke="#38b6ff" stroke-width="5.5" stroke-linecap="round"/>' for d in gang]
 svg.append(f'<path d="{canal}" fill="none" stroke="#062a4a" stroke-opacity=".5" stroke-width="9"/><path d="{canal}" fill="none" stroke="#7fe0ff" stroke-width="4.5" stroke-dasharray="10 6"/>')
+mg=json.load(open('/home/claude/sv/swipe/marg2.json'))['path'];md=path(mg)
+svg.append(f'<path d="{md}" fill="none" stroke="#000" stroke-opacity=".45" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><path d="{md}" fill="none" stroke="#ff5fd2" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>')
+mx,my=P(*mg[len(mg)*2//3])
+svg.append(f'<text x="{mx:.0f}" y="{my+34:.0f}" text-anchor="middle" font-size="26" font-weight="700" fill="#ffd1f3" stroke="#000" stroke-width="4" paint-order="stroke" stroke-opacity=".6">Satya Vihar Marg 2</text>')
 svg.append(f'<rect x="{b0[0]:.0f}" y="{b0[1]:.0f}" width="{b1[0]-b0[0]:.0f}" height="{b1[1]-b0[1]:.0f}" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="12 8" opacity=".85"/>')
 svg.append(f'<circle cx="{hx:.0f}" cy="{hy:.0f}" r="11" fill="none" stroke="#ff2d2d" stroke-width="4"/>')
 svg+=[lab(85.8618,20.3150,'Gangua','#7fd3ff',-62),'<text x="655" y="330" transform="rotate(-83 655 330)" text-anchor="middle" font-size="28" font-weight="700" fill="#bdf1ff" stroke="#000" stroke-width="4" paint-order="stroke" stroke-opacity=".55">East canal</text>',lab(85.8752,20.3157,'Kuakhai River','#bdf1ff',-35,size=24),
