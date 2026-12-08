@@ -15,3 +15,14 @@ f2=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf',12)
 for i,t in enumerate(['Most green lost','outside the study boxes']):
     bb=d.textbbox((cx-35,cy+42+i*15),t,font=f2);d.rectangle([bb[0]-3,bb[1]-2,bb[2]+3,bb[3]+2],fill='white');d.text((cx-35,cy+42+i*15),t,font=f2,fill=(200,0,0))
 im.save('/home/claude/sv/ndvi_change_map_jv.png')
+# Old Town lies about 3 km south of the map's bottom edge: mark its direction with a box-and-arrow tag at the edge
+im=Image.open('/home/claude/sv/ndvi_change_map_jv.png').convert('RGB');d=ImageDraw.Draw(im)
+ox=X(85.8317);by=883
+f3=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf',12)
+t='Old Town box: 3 km south'
+bb=d.textbbox((0,0),t,font=f3);tw=bb[2]-bb[0]
+x0=ox-tw/2-26;y0=by-30
+d.rectangle([x0,y0,x0+tw+34,y0+20],fill='white',outline='black',width=2)
+d.text((x0+6,y0+3),t,font=f3,fill='black')
+ax=x0+tw+22;d.polygon([(ax-5,y0+6),(ax+5,y0+6),(ax,y0+15)],fill='black')
+im.save('/home/claude/sv/ndvi_change_map_jv.png')
