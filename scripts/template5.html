@@ -111,6 +111,10 @@ ol.means{margin:0;padding-left:22px;display:grid;gap:10px;max-width:68ch}
 .grow .gimg img{width:100%;aspect-ratio:1/1;object-fit:cover;border:1px solid var(--rule)}
 .grow .gnone{display:none;aspect-ratio:1/1;border:1px dashed var(--rule);padding:18px;color:var(--muted);font-size:15px;align-content:center;background:repeating-linear-gradient(135deg,#e9f0e2 0 14px,#f2f6ec 14px 28px)}
 .grow input[type=range]{accent-color:var(--home)}
+.grow .gpanel{grid-template-areas:"t i" "s i"}.grow .gtext{grid-area:t}.grow .gimg{grid-area:i}.grow .gsrc{grid-area:s;margin:0;align-self:end}
+@media (max-width:640px){.grow .gpanel{grid-template-areas:"t" "i" "s"}.grow .gtext{display:grid;grid-template-columns:auto 1fr 1fr;gap:2px 12px;align-items:end}.grow .gyear{font-size:34px}.grow .gstat{margin-top:0}.grow .gstat span{font-size:19px}.grow .gstat small{font-size:12px;line-height:1.2}.grow .gev{grid-column:1/-1}}
+.hbars{margin:14px 0}.hbars svg{width:100%;max-width:440px;display:block;height:auto;font-family:var(--body);color:var(--ink);overflow:visible}
+
 
 /* figures */
 figure{margin:0;display:grid;gap:8px}
@@ -307,8 +311,8 @@ a:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(
 
 <section id="city">
   <div class="band"><span class="num">1</span><span class="kicker">The setting</span><h2>Three Bhubaneswars</h2></div>
-  <p class="key"><svg class="icon"><use href="#i-info"/></svg><span><b>Key point:</b> the temple town and the planned capital were built on higher ground. As the city grew past its plans, newer neighbourhoods like Satya Vihar opened up the farmland to the east, close to the river and the highway.</span></p>
-  <p>Bhubaneswar grew in layers. The <b>Old Town</b>, around the Lingaraj temple (built around 1050&nbsp;CE) and the Bindu Sagar tank, is one of India's great temple towns. In 1948 the state chose the land beside it for a new capital, planned by Otto Koenigsberger as a string of <b>neighbourhood units</b> for about 40,000 people, each with its own school, market, dispensary and play areas. From 1968 the <b>Odisha State Housing Board</b>, and from 1983 the <b>Bhubaneswar Development Authority</b>, added planned colonies for low-, middle- and high-income households. Beyond these, private plotting and builders filled in much of the rest.</p>
+  <p class="key"><svg class="icon"><use href="#i-info"/></svg><span><b>Key point:</b> the temple town and the 1948 capital sit on high ground. Satya Vihar is newer: farmland to the east, opened up as the city outgrew its plans.</span></p>
+  <p>Bhubaneswar grew in three layers. The <b>Old Town</b> grew around the Lingaraj temple (about 1050&nbsp;CE). Beside it, Otto Koenigsberger planned the 1948 <b>capital</b> as <b>neighbourhood units</b> for 40,000 people, each with a school, market and dispensary. From 1968 the <b>Housing Board</b> and from 1983 the <b>BDA</b> added planned colonies; private plotting filled the rest, Satya Vihar included.</p>
   <div class="live grow" id="grow">
     <h3 style="margin:0">Watch it grow: 1948 to 2026, to scale</h3>
     <svg id="gaxis" viewBox="0 0 720 210" role="img" aria-label="Population of Bhubaneswar from 1948 to 2026 on a to-scale time axis, with key events marked"></svg>
@@ -328,23 +332,19 @@ a:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(
         <div class="gnone" id="gnone">No satellite image is used before 1990. Satya Vihar was paddy fields and village plots between the Gangua and the Kuakhai.</div>
         <figcaption id="gcap">Satya Vihar, 1 km box</figcaption>
       </figure>
+      <p class="hint gsrc">Population: census 1951–2011, then the draft 2040 plan's path (a satellite model puts 2025 nearer 14 lakh; Census 2027 will settle it). Pictures: 1950s US Army map (1948–89), Landsat 5 at 30&nbsp;m (1990–2009), Esri imagery (2010–26); pre-2017 images enhanced.</p>
     </div>
-    <p class="hint">Old Town is far older than this axis: the Lingaraj temple dates from about 1050&nbsp;CE. Population: census counts 1951–2011; after 2011, the draft 2040 plan's growth path (a satellite-based model puts 2025 nearer 14 lakh). Census 2027 will give the first new count. Pictures: a 1950s US Army Map Service map (University of Texas map library) for 1948–1989, Landsat 5 (USGS, 30&nbsp;m) for 1990–2009, Esri World Imagery archive for 2010–2026; pre-2017 images contrast-enhanced.</p>
   </div>
   <figure>
     <img src="{{PLANMAP}}" alt="Reference map of Bhubaneswar with highways, main roads, railway, the Kuakhai river and Gangua canal. It marks the six study areas (Satya Vihar, Old Town, Saheed Nagar, Nayapalli, Sailashree Vihar, Patia), the nine capital units, Housing Board colonies, BDA schemes and landmarks such as the Lingaraj temple, the railway stations, the airport, Utkal University and KIIT. Low ground is shaded pale blue.">
-    <figcaption><b>Where everything sits.</b> The six boxes are the areas compared throughout this report. Squares 1–9 are the original capital units; Housing Board circles are sized by homes built (Chandrasekharpur alone has over 7,000). The old town and capital sit on the higher west; Satya Vihar sits on the pale-blue low ground between the Gangua canal and the Kuakhai. Tap to enlarge. Roads and rail: OpenStreetMap.</figcaption>
+    <figcaption><b>Where everything sits.</b> Six boxes = the areas compared in this report; squares 1–9 = the 1948 capital units; circles sized by Housing Board homes. High ground lies west; Satya Vihar is on the pale-blue low ground between the Gangua and the Kuakhai. Tap to enlarge. Roads: OpenStreetMap.</figcaption>
   </figure>
-  <div class="factrow">
-    <div class="fact plan"><span class="big">22 m</span><span>Capital units: typical height above the nearest large channel</span></div>
-    <div class="fact plan"><span class="big">14 m</span><span>BDA schemes</span></div>
-    <div class="fact old"><span class="big">12 m</span><span>Old Town</span></div>
-    <div class="fact plan"><span class="big">6 m</span><span>Housing Board colonies</span></div>
-    <div class="fact home"><span class="big">1.6 m</span><span>Satya Vihar</span></div>
-  </div>
-  <p class="hint">Heights are measured to channels that at least 2&nbsp;km² of land drains into. Counting small streams as drains roughly halves the figures for the high-ground areas; Satya Vihar stays under 2&nbsp;m either way. See "Does it depend on what counts as a drain?" in chapter 3.</p>
+  <figure class="hbars">
+    <svg viewBox="0 0 370 128" role="img" aria-label="Typical height above the nearest large drain: capital units 22 m, BDA schemes 14 m, Old Town 12 m, Housing Board colonies 6 m, Satya Vihar 1.6 m"><text x="0" y="15" font-size="13" fill="currentColor">Capital units (1948)</text><rect x="152" y="3" width="165" height="16" fill="var(--accent)" rx="2"/><text x="322" y="16" font-size="13" font-weight="700" fill="currentColor">22 m</text><text x="0" y="41" font-size="13" fill="currentColor">BDA schemes</text><rect x="152" y="29" width="105" height="16" fill="var(--accent)" rx="2"/><text x="262" y="42" font-size="13" font-weight="700" fill="currentColor">14 m</text><text x="0" y="67" font-size="13" fill="currentColor">Old Town</text><rect x="152" y="55" width="90" height="16" fill="var(--gold)" rx="2"/><text x="247" y="68" font-size="13" font-weight="700" fill="currentColor">12 m</text><text x="0" y="93" font-size="13" fill="currentColor">Housing Board colonies</text><rect x="152" y="81" width="45" height="16" fill="var(--accent)" rx="2"/><text x="202" y="94" font-size="13" font-weight="700" fill="currentColor">6 m</text><text x="0" y="119" font-size="13" font-weight="700" fill="currentColor">Satya Vihar</text><rect x="152" y="107" width="12" height="16" fill="var(--home)" rx="2"/><text x="169" y="120" font-size="13" font-weight="700" fill="currentColor">1.6 m</text></svg>
+    <figcaption><b>How high each layer sits</b> above the nearest large drain (2&nbsp;km² or more draining into it). Count small streams as drains and the high-ground figures roughly halve; Satya Vihar stays under 2&nbsp;m either way (chapter 3).</figcaption>
+  </figure>
   <div class="callout">
-    <p><span class="tagx old">Old Town as a reference</span>The Old Town's lanes are just as irregular as Satya Vihar's (grid order 0.22 for both). Yet it scores low on flood hazard, because it sits on higher ground. Irregular streets make getting around harder; it is the ground level that decides where water goes.</p>
+    <p><span class="tagx old">Old Town as a reference</span>Its lanes are as irregular as Satya Vihar's (grid order 0.22 for both), yet its flood hazard is low because it sits high. Street layout affects getting around; ground level decides where water goes.</p>
   </div>
   <a class="backtop" href="#short-h">Back to the summary</a>
 </section>
