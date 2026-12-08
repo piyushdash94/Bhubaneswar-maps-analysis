@@ -2,7 +2,7 @@
 
 How a young neighbourhood on Bhubaneswar's lowest ground compares with the planned city, the Old Town and four other localities. The analysis uses open satellite data, elevation models, OpenStreetMap, population models and published sources.
 
-**Open `index.html` in a browser** for the full interactive report: eight chapters, a year slider from 1948 to 2026, a "raise the water" cross-section, a 2010 vs 2026 image swipe, and tap-to-enlarge maps. The file is self-contained and works offline.
+**Live report: https://piyushdash94.github.io/Bhubaneswar-maps-analysis/** (the address is case-sensitive). You can also open `index.html` in a browser for the full interactive report: eight chapters, a year slider from 1948 to 2026, a "raise the water" cross-section, a 2010 vs 2026 image swipe, and tap-to-enlarge maps. The file is self-contained and works offline.
 
 ## Key findings
 
