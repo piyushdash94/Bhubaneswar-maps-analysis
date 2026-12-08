@@ -1,0 +1,124 @@
+{
+ "Satya Vihar": {
+  "hand_med_0.25km2": 0.6,
+  "hand_med_0.5km2": 1.5,
+  "hand_med_2.0km2": 1.5,
+  "drains_to_channel_upstream_km2_median": 31.2,
+  "share_draining_to_>500km2_channel": 0.0,
+  "flowpath_to_channel_m_median": 480,
+  "height_above_nearest_mapped_waterway_m_median": 2.0,
+  "nearest_mapped_waterway_dist_m_median": 348,
+  "nearest_mapped_waterway_types": [
+   [
+    "river",
+    550
+   ],
+   [
+    "canal:Gangua Canal",
+    539
+   ]
+  ],
+  "ground_elev_m_median": 17.9
+ },
+ "Old Town": {
+  "hand_med_0.25km2": 6.3,
+  "hand_med_0.5km2": 8.0,
+  "hand_med_2.0km2": 13.9,
+  "drains_to_channel_upstream_km2_median": 6.4,
+  "share_draining_to_>500km2_channel": 0.0,
+  "flowpath_to_channel_m_median": 1320,
+  "height_above_nearest_mapped_waterway_m_median": 7.3,
+  "nearest_mapped_waterway_dist_m_median": 629,
+  "nearest_mapped_waterway_types": [
+   [
+    "canal",
+    829
+   ],
+   [
+    "stream",
+    293
+   ]
+  ],
+  "ground_elev_m_median": 27.0
+ },
+ "Saheed Nagar": {
+  "hand_med_0.25km2": 10.0,
+  "hand_med_0.5km2": 10.6,
+  "hand_med_2.0km2": 11.9,
+  "drains_to_channel_upstream_km2_median": 8.3,
+  "share_draining_to_>500km2_channel": 0.0,
+  "flowpath_to_channel_m_median": 735,
+  "height_above_nearest_mapped_waterway_m_median": 10.5,
+  "nearest_mapped_waterway_dist_m_median": 551,
+  "nearest_mapped_waterway_types": [
+   [
+    "drain",
+    810
+   ],
+   [
+    "canal:Gangua Canal",
+    309
+   ],
+   [
+    "canal",
+    3
+   ]
+  ],
+  "ground_elev_m_median": 38.1
+ },
+ "Nayapalli": {
+  "hand_med_0.25km2": 3.2,
+  "hand_med_0.5km2": 3.4,
+  "hand_med_2.0km2": 6.6,
+  "drains_to_channel_upstream_km2_median": 2.0,
+  "share_draining_to_>500km2_channel": 0.0,
+  "flowpath_to_channel_m_median": 450,
+  "height_above_nearest_mapped_waterway_m_median": 6.6,
+  "nearest_mapped_waterway_dist_m_median": 361,
+  "nearest_mapped_waterway_types": [
+   [
+    "drain",
+    1122
+   ]
+  ],
+  "ground_elev_m_median": 46.1
+ },
+ "Sailashree Vihar": {
+  "hand_med_0.25km2": 7.8,
+  "hand_med_0.5km2": 8.0,
+  "hand_med_2.0km2": 16.4,
+  "drains_to_channel_upstream_km2_median": 6.1,
+  "share_draining_to_>500km2_channel": 0.0,
+  "flowpath_to_channel_m_median": 810,
+  "height_above_nearest_mapped_waterway_m_median": 17.4,
+  "nearest_mapped_waterway_dist_m_median": 748,
+  "nearest_mapped_waterway_types": [
+   [
+    "drain",
+    1089
+   ]
+  ],
+  "ground_elev_m_median": 46.6
+ },
+ "Patia": {
+  "hand_med_0.25km2": 4.3,
+  "hand_med_0.5km2": 4.7,
+  "hand_med_2.0km2": 5.8,
+  "drains_to_channel_upstream_km2_median": 2.0,
+  "share_draining_to_>500km2_channel": 0.0,
+  "flowpath_to_channel_m_median": 915,
+  "height_above_nearest_mapped_waterway_m_median": 7.2,
+  "nearest_mapped_waterway_dist_m_median": 1114,
+  "nearest_mapped_waterway_types": [
+   [
+    "stream:kalarahanga canal route",
+    1056
+   ],
+   [
+    "canal",
+    66
+   ]
+  ],
+  "ground_elev_m_median": 25.6
+ }
+}

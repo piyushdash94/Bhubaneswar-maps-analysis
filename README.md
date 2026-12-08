@@ -8,7 +8,7 @@ How a young neighbourhood on Bhubaneswar's lowest ground compares with the plann
 
 | | Satya Vihar | Comparison |
 |---|---|---|
-| Height above nearest drain (median) | about 1.5 m | lowest of the six areas compared; planned colonies sit 6–22 m above their drains |
+| Height above nearest drain (median) | 0.6–2.0 m, depending on what counts as a drain | lowest under every definition; the high-ground areas sit roughly 3–17 m up (see `data/drainage/hand_check.json`) |
 | Land within 2 m of drain level | 78% | Saheed Nagar 7%, Old Town 9% |
 | High or very-high flood hazard | 50% | Old Town 9%, Saheed Nagar 2% |
 | Radar water after the 6 Aug 2026 rain | about 1% of the box | 0% in four of the other five areas |
@@ -19,6 +19,8 @@ How a young neighbourhood on Bhubaneswar's lowest ground compares with the plann
 | People per km² (2025 model) | about 11,400 | older colonies 14,000–18,600; city edge 900–8,000 |
 
 **The Gangua.** The channel on Satya Vihar's west edge is the Gangua, the city's main drain. It runs south past Palasuni to the Daya, and about 31 km² of the city drains into it above Satya Vihar. Its bed falls only about 0.3 m per km through the city. It is now the focus of a ₹8,736 crore revival, a ₹100.89 crore treatment plant, and a scheme to divert about 30% of the Chandaka catchment's floodwater to the Kuakhai. More channel capacity here would protect a larger share of homes than almost anywhere else in the city.
+
+**Drainage.** The city drains through ten numbered natural drains; nine end in the Gangua. Satya Vihar sits on the Gangua itself, just below where drain 4 joins, while the other areas sit near the top of their own drains. The local street drains (about 1,839 km city-wide) are not mapped in any open dataset.
 
 ## Repository layout
 

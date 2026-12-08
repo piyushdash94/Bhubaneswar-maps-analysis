@@ -1,0 +1,50 @@
+{
+ "Satya Vihar": {
+  "drain_km": 0,
+  "ditch_km": 0,
+  "canal_km": 1.17,
+  "stream_river_km": 3.35,
+  "culverts": 0,
+  "road_km": 22.5
+ },
+ "Old Town": {
+  "drain_km": 0,
+  "ditch_km": 0,
+  "canal_km": 0,
+  "stream_river_km": 0,
+  "culverts": 0,
+  "road_km": 23.26
+ },
+ "Saheed Nagar": {
+  "drain_km": 0,
+  "ditch_km": 0,
+  "canal_km": 0,
+  "stream_river_km": 0,
+  "culverts": 0,
+  "road_km": 24.67
+ },
+ "Nayapalli": {
+  "drain_km": 0.59,
+  "ditch_km": 0,
+  "canal_km": 0,
+  "stream_river_km": 0,
+  "culverts": 1,
+  "road_km": 22.99
+ },
+ "Sailashree Vihar": {
+  "drain_km": 0,
+  "ditch_km": 0,
+  "canal_km": 0,
+  "stream_river_km": 0,
+  "culverts": 0,
+  "road_km": 33.21
+ },
+ "Patia": {
+  "drain_km": 0,
+  "ditch_km": 0,
+  "canal_km": 0,
+  "stream_river_km": 0,
+  "culverts": 0,
+  "road_km": 25.66
+ }
+}

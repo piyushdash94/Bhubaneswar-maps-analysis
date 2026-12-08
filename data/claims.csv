@@ -30,3 +30,9 @@ C28,People,"2011 literacy, sex ratio, slum share","91.7%; 892 women per 1,000 me
 C29,People,Next census,House-listing 2026; enumeration Feb 2027,external,https://www.business-standard.com/india-news/census-2027-begins-today-to-be-conducted-digitally-for-first-time-126040100045_1.html,
 C30,History,Planning eras sit at different heights above drains,"Capital units ~22 m, BDA ~14 m, Old Town ~12 m, Housing Board ~6 m, Satya Vihar 1.6 m",analysis,data/terrain_flood/plan_hand.json,
 C31,History,Satellite images of Satya Vihar by year,"10 captures, Apr 2010 – Jan 2026",analysis,data/imagery/capture_dates.json,Esri World Imagery Wayback
+C32,Drainage,"Ten major natural drains; drain 1 to Kuakhai, 2–10 to Gangua; ~103 km² drained",see data/drainage/major_drains.csv,external,https://cms.bhubaneswarone.in/uploadDocuments/content/City_Disaster_Management_Plan_BMC_2024.pdf,
+C33,Drainage,Elevation model matches published drain catchments,~99 km² at the Gangua city outlet (published 103); drain 4 branch 12.6 km² (published 13.67),analysis,scripts/gangua_upstream.py,
+C34,Drainage,Height above drain depends on drain definition; ranking does not,e.g. Old Town 13.9 m (≥2 km² channels) vs 6.3 m (≥0.25 km²); Satya Vihar 0.6–2.0 m,analysis,data/drainage/hand_check.json,none of the six areas drains to the Kuakhai
+C35,Drainage,"Local drain network ~1,839 km, 1,380 km under BMC",May 2025,external,https://www.orissapost.com/cs-thrust-on-sustainable-solution-to-drainage-issues/,
+C36,Drainage,Drains designed without design discharge; nine major drains narrowed 2–3 m; pipes obstruct Gangua near Palasuni bridge,,external,https://cag.gov.in/uploads/download_audit_report/2024/English_PA_SWD-&-SMS-06754649d967c42.35261715.pdf,CAG Report No. 8 of 2024
+C37,Drainage,Local drains are not mapped in OpenStreetMap inside five of six study boxes,0 km mapped drains except 0.6 km in Nayapalli,analysis,data/drainage/local_drains_osm.json,

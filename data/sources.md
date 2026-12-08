@@ -27,6 +27,12 @@
 - Palasuni bridge over the Gangua: https://odishabytes.com/bridge-on-bhubaneswars-gangua-nala-to-be-widened-to-6-lanes-informs-aparajita-sarangi
 - Rainfall normals, JMA station 42971: https://ds.data.jma.go.jp/gmd/tcc/tcc/products/climate/normal/parts/NrmMonth_e.php?stn=42971
 
+## City drainage
+- BMC City Disaster Management Plan 2024 (major drain table): https://cms.bhubaneswarone.in/uploadDocuments/content/City_Disaster_Management_Plan_BMC_2024.pdf
+- CAG performance audit of storm water drainage and sewerage, Odisha (Report 8 of 2024): https://cag.gov.in/uploads/download_audit_report/2024/English_PA_SWD-&-SMS-06754649d967c42.35261715.pdf
+- Drain network lengths, May 2025: https://www.orissapost.com/cs-thrust-on-sustainable-solution-to-drainage-issues/
+- Bhubaneswar CDP 2030, drainage chapter: https://www.scribd.com/document/577225741/Final-Proposal-CDP-BDPA
+
 ## Population and history
 - Census history: https://www.dailypioneer.com/2020/state-editions/bbsr-needs-more-native-trees-to-curb-air-pollution.html
 - Census 2011 details: https://citypopulation.de/en/india/odisha/admin/khordha/03055__bhubaneswar
