@@ -125,7 +125,7 @@ ax.legend(handles=[Line2D([],[],color='#c0392b',lw=4,label='NH16'),Line2D([],[],
 ax.set_title('Roads today and the road projects within 3 km')
 fig.savefig('figs2/detail_roads.png',dpi=110,bbox_inches='tight');plt.close()
 # ---------- FIGURE 2: drains + flow
-fig,ax=plt.subplots(figsize=(7.6,7.4),dpi=110)
+fig=plt.figure(figsize=(8.4,9.2),dpi=110);ax=fig.add_axes([0.01,0.165,0.98,0.80]);cax=fig.add_axes([0.22,0.135,0.56,0.016])
 im=ax.imshow(np.clip(H,0,10),cmap='YlGnBu_r',vmin=0,vmax=10,extent=ext,alpha=.8)
 for wid,tg,x,y in roads:
     if tg.get('highway') in('trunk','primary','secondary'): ax.plot(x,y,color='#444',lw=1.2,alpha=.5,zorder=2)
@@ -157,6 +157,10 @@ for _ in range(400):
 route=np.array(route);ax.plot(route[:,0],route[:,1],color='#ffd400',lw=3.2,zorder=5.5,path_effects=[__import__('matplotlib.patheffects',fromlist=['x']).withStroke(linewidth=5,foreground='black')])
 for wid,tg,x,y in water:
     ax.plot(x,y,color='#ff4fa3',lw=1.6 if tg.get('waterway') in('canal','drain') else 1.1,zorder=5,alpha=.9)
+ec=json.load(open('/home/claude/sv/swipe/east_canal_lonlat.json'));ecx,ecy=rel([p[0] for p in ec],[p[1] for p in ec])
+ax.plot(ecx,ecy,color='#062a4a',lw=5,alpha=.6,zorder=6.2);ax.plot(ecx,ecy,color='#7fe0ff',lw=2.6,ls=(0,(4,2.5)),zorder=6.3)
+for k in (1,3,5): ax.annotate('',xy=(ecx[k+1],ecy[k+1]),xytext=(ecx[k],ecy[k]),arrowprops=dict(arrowstyle='-|>',color='#7fe0ff',lw=0,mutation_scale=16,shrinkA=0,shrinkB=0),zorder=6.4)
+ax.annotate('East canal (traced from images):\nground falls south, so it likely\ndrains towards Palasuni',xy=(ecx[4],ecy[4]),xytext=(ecx[4]+520,ecy[4]-120),fontsize=8.6,weight='semibold',color='#0b4f8a',arrowprops=dict(arrowstyle='->',lw=1.1,color='#0b4f8a'),path_effects=[__import__('matplotlib.patheffects',fromlist=['x']).withStroke(linewidth=3,foreground='white')],zorder=10)
 ax.add_patch(plt.Rectangle((-500,-500),1000,1000,fill=False,ec=HOME,lw=2.4,zorder=6))
 ax.scatter(0,0,marker='*',s=230,c='#ffcc00',edgecolor='black',zorder=9)
 x,y=rel([85.8628],[20.3122]);ax.scatter(x,y,s=45,c='white',edgecolor='black',zorder=8)
@@ -166,8 +170,8 @@ x,y=rel([85.8637],[20.3010]);ax.scatter(x,y,s=60,marker='s',c='#00a693',edgecolo
 ax.annotate('Gangua at Palasuni bridge:\nflows on south to the Daya',xy=(x[0],y[0]),xytext=(-2480,-1520),fontsize=8.6,weight='semibold',arrowprops=dict(arrowstyle='->',lw=1.1),path_effects=[__import__('matplotlib.patheffects',fromlist=['x']).withStroke(linewidth=3,foreground='white')],zorder=10)
 street_names(ax,fs=8.8,maxn=7,gap=1100,avoid=[(-2600,-600,-1600,-1100),(300,2000,-2400,-1900)]);place_labels(ax,fs=9.5,skip=('Palasuni',));ax.set_xlim(*LIM[0]);ax.set_ylim(*LIM[1]);ax.set_aspect('equal');ax.set_xticks([]);ax.set_yticks([])
 ax.plot([LIM[0][0]+150,LIM[0][0]+1150],[LIM[1][0]+150]*2,color='black',lw=3);ax.text(LIM[0][0]+650,LIM[1][0]+210,'1 km',ha='center',fontsize=10.5)
-cb=fig.colorbar(im,ax=ax,shrink=.55,pad=.02);cb.set_label('Height above nearest drain (m)')
-ax.legend(handles=[Line2D([],[],color='#ff4fa3',lw=1.6,label='Mapped canals and drains (OSM)'),Line2D([],[],color='#08306b',lw=2.5,label='Flow paths (width = upstream area)'),Line2D([],[],color='#ffd400',marker='>',ls='',markeredgecolor='black',label='Modelled flow direction'),Line2D([],[],color='#ffd400',lw=3.2,label='Route of water leaving the Gangua here')],loc='upper center',bbox_to_anchor=(0.5,0.0),ncol=2,fontsize=8.8,frameon=False,columnspacing=1.2,handlelength=1.6,borderaxespad=0.2)
+cb=fig.colorbar(im,cax=cax,orientation='horizontal');cb.set_label('Height above nearest drain (m)',fontsize=10.5);cb.ax.tick_params(labelsize=10)
+ax.legend(handles=[Line2D([],[],color='#ff4fa3',lw=1.6,label='Mapped canals and drains (OSM)'),Line2D([],[],color='#08306b',lw=2.5,label='Flow paths (width = upstream area)'),Line2D([],[],color='#ffd400',marker='>',ls='',markeredgecolor='black',label='Modelled flow direction'),Line2D([],[],color='#ffd400',lw=3.2,label='Route of water leaving the Gangua here'),Line2D([],[],color='#7fe0ff',lw=2.6,ls=(0,(4,2.5)),label='East canal (traced), likely flow ▼')],loc='lower center',bbox_to_anchor=(0.5,0.0),bbox_transform=fig.transFigure,ncol=2,fontsize=8.8,frameon=False,columnspacing=1.2,handlelength=1.6,borderaxespad=0.2)
 ax.set_title('Drains and which way water runs')
 fig.savefig('figs2/detail_drains.png',dpi=110,bbox_inches='tight',pad_inches=0.04);plt.close()
 # ---------- FIGURE 3: water-level scenarios
