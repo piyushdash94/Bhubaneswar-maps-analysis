@@ -7,3 +7,11 @@ d.ellipse([x-6,y-6,x+6,y+6],fill='white',outline='black',width=2);d.ellipse([x-2
 f=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf',12)
 t='Jaydev Vihar';bb=d.textbbox((x+10,y-8),t,font=f);d.rectangle([bb[0]-3,bb[1]-2,bb[2]+3,bb[3]+2],fill='white');d.text((x+10,y-8),t,font=f,fill='black')
 im.save('/home/claude/sv/ndvi_change_map_jv.png');print(round(x),round(y))
+# Red box: the 1 km window with the highest share of strongly red pixels (change below about -0.15) outside the study boxes and the Kuakhai corridor
+im=Image.open('/home/claude/sv/ndvi_change_map_jv.png').convert('RGB');d=ImageDraw.Draw(im)
+cx,cy=97,207
+d.rectangle([cx-35,cy-35,cx+35,cy+35],outline=(200,0,0),width=4)
+f2=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf',12)
+for i,t in enumerate(['Most green lost','outside the study boxes']):
+    bb=d.textbbox((cx-35,cy+42+i*15),t,font=f2);d.rectangle([bb[0]-3,bb[1]-2,bb[2]+3,bb[3]+2],fill='white');d.text((cx-35,cy+42+i*15),t,font=f2,fill=(200,0,0))
+im.save('/home/claude/sv/ndvi_change_map_jv.png')
