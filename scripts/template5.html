@@ -314,11 +314,11 @@ a:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(
   <p class="key"><svg class="icon"><use href="#i-info"/></svg><span><b>Key point:</b> the temple town and the 1948 capital sit on high ground. Satya Vihar is newer: farmland to the east, opened up as the city outgrew its plans.</span></p>
   <p>Bhubaneswar grew in three layers. The <b>Old Town</b> grew around the Lingaraj temple (about 1050&nbsp;CE). Beside it, Otto Koenigsberger planned the 1948 <b>capital</b> as <b>neighbourhood units</b> for 40,000 people, each with a school, market and dispensary. From 1968 the <b>Housing Board</b> and from 1983 the <b>BDA</b> added planned colonies; private plotting filled the rest, Satya Vihar included.</p>
   <div class="live grow" id="grow">
-    <h3 style="margin:0">Watch it grow: 1948 to 2026, to scale</h3>
+    <h3 style="margin:0">Watch it grow: 1948 to 2026</h3>
     <svg id="gaxis" viewBox="0 0 720 210" role="img" aria-label="Population of Bhubaneswar from 1948 to 2026 on a to-scale time axis, with key events marked"></svg>
     <div class="ctrl">
       <label for="gyr">Drag through the years</label>
-      <input type="range" id="gyr" min="1948" max="2026" step="1" value="2026" aria-describedby="gout">
+      <input type="range" id="gyr" min="0" max="24" step="1" value="24" aria-describedby="gout">
     </div>
     <div class="gpanel">
       <div class="gtext" id="gout" aria-live="polite">
@@ -332,7 +332,7 @@ a:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(
         <div class="gnone" id="gnone">No satellite image is used before 1990. Satya Vihar was paddy fields and village plots between the Gangua and the Kuakhai.</div>
         <figcaption id="gcap">Satya Vihar, 1 km box</figcaption>
       </figure>
-      <p class="hint gsrc">Population: census 1951–2011, then the draft 2040 plan's path (a satellite model puts 2025 nearer 14 lakh; Census 2027 will settle it). Pictures: 1950s US Army map (1948–89), Landsat 5 at 30&nbsp;m (1990–2009), Esri imagery (2010–26); pre-2017 images enhanced.</p>
+      <p class="hint gsrc">Population: census 1951–2011, then the draft 2040 plan's path (a satellite model puts 2025 nearer 14 lakh; Census 2027 will settle it). Pictures: 1950s US Army map, Landsat 5 at 30&nbsp;m (1987–2009), Esri imagery (2010–26); pre-2017 images enhanced. NH16 dates: 1954 map, Landsat, Lok Sabha answer of April 2002.</p>
     </div>
   </div>
   <figure>
@@ -779,7 +779,8 @@ a:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(
   var svg=document.getElementById('gaxis');if(!svg)return;var NS='http://www.w3.org/2000/svg';
   var G=JSON.parse(document.getElementById('growdata').textContent);
   var W=720,H=210,ml=46,mr=16,mt=14,mb=58,x0=1948,x1=2026,ymax=12;
-  function X(y){return ml+(y-x0)/(x1-x0)*(W-ml-mr);} function Y(v){return mt+(1-v/ymax)*(H-mt-mb);}
+  var ST=[1948,1954,1987,1990,1995,2000,2005,2009];for(var q=2010;q<=2026;q++)ST.push(q);
+  function X(y){var n=ST.length-1,u=(W-ml-mr)/n;if(y<=ST[0])return ml;for(var i=0;i<n;i++){if(y<=ST[i+1])return ml+u*(i+(y-ST[i])/(ST[i+1]-ST[i]));}return W-mr;} function Y(v){return mt+(1-v/ymax)*(H-mt-mb);}
   function el(t,a,p){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);(p||svg).appendChild(e);return e;}
   function pop(y){var c=G.census,ks=Object.keys(c).map(Number).sort(function(a,b){return a-b;});
     if(y<=ks[0]){return c[ks[0]]*Math.pow(1.087,y-ks[0]);}
@@ -793,13 +794,17 @@ a:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(
   Object.keys(G.census).forEach(function(k){el('circle',{cx:X(+k),cy:Y(G.census[k]/1e5),r:4,fill:'#2f5d7c'});});
   var t=el('text',{x:ml+4,y:Y(11),'font-size':15,style:'fill:var(--muted)'});t.textContent='City population (lakh)';
   el('line',{x1:ml,x2:W-mr,y1:H-mb,y2:H-mb,style:'stroke:var(--ink)'});
-  for(y=1950;y<=2020;y+=10){el('line',{x1:X(y),x2:X(y),y1:H-mb,y2:H-mb+6,style:'stroke:var(--ink)'});var tt=el('text',{x:X(y),y:H-mb+22,'text-anchor':'middle','font-size':15,style:'fill:var(--ink)'});tt.textContent=y;}
-  G.events.forEach(function(e){el('line',{x1:X(e[0]),x2:X(e[0]),y1:H-mb-6,y2:H-mb+36,stroke:e[0]>=2000?'#d9622b':'#8a6d0f','stroke-width':2});});
-  var tt2=el('text',{x:ml,y:H-6,'font-size':14,style:'fill:var(--muted)'});tt2.textContent='Ticks below the axis mark the events listed beside the picture';
+  el('rect',{x:ml,y:mt,width:X(2010)-ml,height:H-mb-mt,fill:'#8a6d0f',opacity:.07});
+  var ct=el('text',{x:(ml+X(2010))/2,y:mt+30,'text-anchor':'middle','font-size':13,style:'fill:var(--muted)'});ct.textContent='early years squeezed';
+  var ct2=el('text',{x:(X(2010)+W-mr)/2,y:H-mb-10,'text-anchor':'middle','font-size':13,style:'fill:var(--muted)'});ct2.textContent='one step per year';
+  ST.forEach(function(y){el('line',{x1:X(y),x2:X(y),y1:H-mb,y2:H-mb+5,style:'stroke:var(--ink)'});});
+  [[1948,'1948','start'],[1990,'1990'],[2010,'2010'],[2015,'2015'],[2020,'2020'],[2026,'2026','end']].forEach(function(a){var tt=el('text',{x:X(a[0]),y:H-mb+22,'text-anchor':a[2]||'middle','font-size':15,style:'fill:var(--ink)'});tt.textContent=a[1];});
+  G.events.forEach(function(e){el('line',{x1:X(e[0]),x2:X(e[0]),y1:H-mb-6,y2:H-mb+36,stroke:/NH/.test(e[1])?'#ff8a3d':(e[0]>=2000?'#d9622b':'#8a6d0f'),'stroke-width':2});});
+  var tt2=el('text',{x:ml,y:H-6,'font-size':14,style:'fill:var(--muted)'});tt2.textContent='Ticks below the axis mark events (orange = highway). Time before 2010 is compressed.';
   var cur=el('line',{y1:mt,y2:H-mb+36,stroke:'#d9622b','stroke-width':3});var dot=el('circle',{r:7,fill:'#d9622b',stroke:'#fff','stroke-width':2});
   var inp=document.getElementById('gyr'),img=document.getElementById('gimgel'),none=document.getElementById('gnone'),cap=document.getElementById('gcap');
   function fmt(n){return n>=1e5?(n/1e5).toFixed(n>=1e6?1:1)+' lakh':Math.round(n/1000)+',000';}
-  function upd(){var y=+inp.value,p=pop(y);cur.setAttribute('x1',X(y));cur.setAttribute('x2',X(y));dot.setAttribute('cx',X(y));dot.setAttribute('cy',Y(p/1e5));
+  function upd(){var y=ST[+inp.value],p=pop(y);inp.setAttribute('aria-valuetext',String(y));cur.setAttribute('x1',X(y));cur.setAttribute('x2',X(y));dot.setAttribute('cx',X(y));dot.setAttribute('cy',Y(p/1e5));
     document.getElementById('gyear').textContent=y;
     var exact=G.census[y];document.getElementById('gpop').textContent=(exact?'':'≈ ')+(exact?exact.toLocaleString('en-IN'):fmt(p));
     document.getElementById('gpopn').textContent=exact?'people in the city (census)':(y>2011?'people in the city (projection)':'people in the city (between censuses)');
@@ -807,7 +812,7 @@ a:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(
     else if(y>=2010){bx.style.display='';document.getElementById('gsv').textContent='Filling in';document.getElementById('gsvn').textContent='Satya Vihar: see the picture';}else bx.style.display='none';
     var ev=document.getElementById('gev');ev.innerHTML='';G.events.filter(function(e){return e[0]<=y;}).slice(-4).forEach(function(e,i,a){var li=document.createElement('li');li.textContent=e[0]+': '+e[1];if(i===a.length-1)li.className='now';ev.appendChild(li);});
     var im=null;G.imgs.forEach(function(m){if(m[0]<=y)im=m;});
-    if(im){img.style.display='';none.style.display='none';img.src=im[2];img.alt=im[3]==='map'?'1950s topographic map of the area around today\'s Satya Vihar':(im[3]?'Landsat satellite view, 3 km around Satya Vihar, ':'Satellite view of Satya Vihar, ')+im[1];cap.textContent=im[3]==='map'?'US Army Map Service map, compiled 1954 from Survey of India sheets of 1929–31 (10 km view). The Kuakhai, the railway, Mancheswar and scattered villages; the orange box marks roughly where Satya Vihar is today.':im[3]?('Landsat 5, '+im[1]+': 30 m pixels, so only fields, water and large patches show. 3 km view; white box = the 1 km study area.'):('Satya Vihar, 1 km box. Image captured '+im[1]+'.');}
+    if(im){img.style.display='';none.style.display='none';img.src=im[2];img.alt=im[3]==='map'?'1950s topographic map of the area around today\'s Satya Vihar':(im[3]?'Landsat satellite view, 3 km around Satya Vihar, ':'Satellite view of Satya Vihar, ')+im[1];cap.textContent=im[3]==='map'?'US Army Map Service map, compiled 1954 from Survey of India sheets of 1929–31 (10 km view). The Kuakhai, the railway, Mancheswar and scattered villages; the orange box marks roughly where Satya Vihar is today.':im[3]?('Landsat 5, '+im[1]+', 30 m pixels: only fields, water and big patches show. 3 km view; white box = the study area. Lines added: Gangua and the Kuakhai (blue), east canal (dashed), NH16 (orange).'):('Satya Vihar, 1 km box, '+im[1]+'. Lines added: Gangua (blue), east canal (dashed), NH16 (orange).');}
     else{img.style.display='none';none.style.display='grid';cap.textContent='Before high-resolution imagery';}
   }
   inp.addEventListener('input',upd);upd();
