@@ -1,0 +1,68 @@
+{
+ "Palasuni": {
+  "lat": 20.3002088,
+  "lon": 85.8647547,
+  "src": "2019 Pioneer",
+  "match": "Trytoon Academy, Palasuni Hat, NH16, Ward 18, North Zone, Bh"
+ },
+ "Nayapalli": {
+  "lat": 20.2831912,
+  "lon": 85.8186698,
+  "src": "2019 Pioneer; 2024 OdishaTV; 2019 DH",
+  "match": "Nayapalli, Ward 37, South West Zone, Bhubaneswar Municipal C"
+ },
+ "Jayadev Vihar": {
+  "lat": 20.2953226,
+  "lon": 85.8248421,
+  "src": "2019 Pioneer; HRVA 2014",
+  "match": "Jayadev Vihar Square, Ward 28, South East Zone, Bhubaneswar "
+ },
+ "Acharya Vihar": {
+  "lat": 20.2955903,
+  "lon": 85.8295307,
+  "src": "2019 Pioneer; HRVA 2014",
+  "match": "Acharya Vihar, Ward 28, South East Zone, Bhubaneswar Municip"
+ },
+ "Rasulgarh": {
+  "lat": 20.3001365,
+  "lon": 85.8628347,
+  "src": "OdishaBytes; 2025 BMC advisory",
+  "match": "Rasulgarh Flyover, Ward 10, North Zone, Bhubaneswar Municipa"
+ },
+ "Saheed Nagar": {
+  "lat": 20.2886824,
+  "lon": 85.8488154,
+  "src": "2026 PTI",
+  "match": "Saheed Nagar, Bhubaneswar Municipal Corporation, Bhubaneswar"
+ },
+ "Dumduma": {
+  "lat": 20.243409,
+  "lon": 85.7868755,
+  "src": "Deccan Herald",
+  "match": "Dumduma Crossing, Ward 65, South West Zone, Bhubaneswar Muni"
+ },
+ "Old Town": {
+  "lat": 20.2383012,
+  "lon": 85.8316755,
+  "src": "OdishaBytes",
+  "match": "Old Town, Ward 60, South East Zone, Bhubaneswar Municipal Co"
+ },
+ "Satya Nagar": {
+  "lat": 20.2752608,
+  "lon": 85.8531761,
+  "src": "OdishaBytes",
+  "match": "Satya Nagar, Ward 33, South East Zone, Bhubaneswar Municipal"
+ },
+ "Chandrasekharpur": {
+  "lat": 20.3421722,
+  "lon": 85.8201153,
+  "src": "HRVA 2014",
+  "match": "Chandrasekharpur Bus Depot, North Zone, Bhubaneswar Municipa"
+ },
+ "Rangamatia": {
+  "lat": 20.327365,
+  "lon": 85.8418132,
+  "src": "HRVA 2014",
+  "match": "Rangamatia Tala Sahi Road, Ward 9, North Zone, Bhubaneswar M"
+ }
+}

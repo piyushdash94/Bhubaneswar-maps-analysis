@@ -1,0 +1,109 @@
+{
+ "res": {
+  "low_share": {
+   "auc": 0.49236111111111114,
+   "ci": [
+    0.33678819444444447,
+    0.6325
+   ],
+   "pos_median": 0.09366391184573022,
+   "bg_median": 0.07897153351698781
+  },
+  "mean_hand": {
+   "auc": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "pos_median": NaN,
+   "bg_median": NaN
+  },
+  "mean_elev": {
+   "auc": 0.4822222222222222,
+   "ci": [
+    0.3488402777777778,
+    0.6133333333333333
+   ],
+   "pos_median": 35.756248474121094,
+   "bg_median": 31.855478286743164
+  },
+  "dist_channel": {
+   "auc": 0.5251388888888889,
+   "ci": [
+    0.38083333333333336,
+    0.6937534722222222
+   ],
+   "pos_median": 534.1348144429458,
+   "bg_median": 518.7223794779501
+  }
+ },
+ "pos": {
+  "Rasulgarh\u2013Palasuni": {
+   "low_share": 0.03994490358126723,
+   "mean_hand": NaN,
+   "mean_elev": 22.356834411621094,
+   "dist_channel": 666.5284496431834
+  },
+  "Acharya/Jayadev Vihar": {
+   "low_share": 0.293388429752066,
+   "mean_hand": NaN,
+   "mean_elev": 46.19923782348633,
+   "dist_channel": 87.62428879445669
+  },
+  "Nayapalli": {
+   "low_share": 0.10468319559228643,
+   "mean_hand": NaN,
+   "mean_elev": 45.84043502807617,
+   "dist_channel": 108.16653826391968
+  },
+  "Saheed Nagar": {
+   "low_share": 0.12947658402203852,
+   "mean_hand": NaN,
+   "mean_elev": 36.15645217895508,
+   "dist_channel": 483.73546489791295
+  },
+  "Dumduma": {
+   "low_share": 0.0,
+   "mean_hand": NaN,
+   "mean_elev": 35.756248474121094,
+   "dist_channel": 859.0692637965813
+  },
+  "Old Town": {
+   "low_share": 0.09366391184573022,
+   "mean_hand": NaN,
+   "mean_elev": 26.462984085083008,
+   "dist_channel": 466.6904755831213
+  },
+  "Satya Nagar": {
+   "low_share": -2.1447490248440525e-16,
+   "mean_hand": NaN,
+   "mean_elev": 30.0548038482666,
+   "dist_channel": 930.4837451562494
+  },
+  "Chandrasekharpur": {
+   "low_share": 0.04683195592286482,
+   "mean_hand": NaN,
+   "mean_elev": 37.144378662109375,
+   "dist_channel": 534.1348144429458
+  },
+  "Rangamatia": {
+   "low_share": 0.18181818181818166,
+   "mean_hand": NaN,
+   "mean_elev": 24.801654815673828,
+   "dist_channel": 742.1590126111788
+  }
+ },
+ "n_neg": 400,
+ "satya": {
+  "low_share": 0.3553719008264466,
+  "mean_hand": NaN,
+  "mean_elev": 17.684894561767578,
+  "dist_channel": 483.73546489791295
+ },
+ "satya_pct_more_exposed": {
+  "low_share": 0.1375,
+  "mean_hand": 0.0,
+  "mean_elev": 0.115,
+  "dist_channel": 0.46
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "cv": {
+  "HAND only": [
+   0.8799940414060041,
+   0.0334377148545407
+  ],
+  "Logistic (6 features)": [
+   0.9501914913790029,
+   0.010693607615001823
+  ],
+  "Random forest": [
+   0.9578555967699618,
+   0.012153409296636554
+  ]
+ },
+ "coef": {
+  "HAND": -2.4,
+  "log upstream area": -0.05,
+  "distance to channel": -0.72,
+  "elevation": -2.06,
+  "slope": -1.54,
+  "built-up share": -5.32
+ },
+ "rf_importance": {
+  "HAND": 0.237,
+  "log upstream area": 0.018,
+  "distance to channel": 0.076,
+  "elevation": 0.273,
+  "slope": 0.17,
+  "built-up share": 0.225
+ },
+ "scores": {
+  "Satya Vihar (home)": {
+   "mean": 0.0018570091485920054,
+   "p90": 0.003171496028200305,
+   "share_gt5": 0.0
+  },
+  "Saheed Nagar": {
+   "mean": 5.5328517448785076e-05,
+   "p90": 8.930249862905723e-05,
+   "share_gt5": 0.0
+  },
+  "Nayapalli": {
+   "mean": 0.00022522584410520098,
+   "p90": 0.0002717055610160748,
+   "share_gt5": 0.0
+  },
+  "Sailashree Vihar": {
+   "mean": 2.3130095098545053e-05,
+   "p90": 6.425718595297137e-05,
+   "share_gt5": 0.0
+  },
+  "Patia": {
+   "mean": 0.005057497830712144,
+   "p90": 0.015356353160612542,
+   "share_gt5": 0.0374331550802139
+  }
+ },
+ "n_cells": 272373,
+ "n_pos": 2392
+}

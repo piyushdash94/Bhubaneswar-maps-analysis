@@ -1,0 +1,2237 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-07T08:42:17Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1686662993,
+  "lat": 20.2507628,
+  "lon": 85.7826009,
+  "tags": {
+    "addr:postcode": "751019",
+    "name": "Rajiv Nagar",
+    "name:or": "ରାଜିବ ନଗର",
+    "place": "village",
+    "postal_code": "751019"
+  }
+},
+{
+  "type": "node",
+  "id": 2390712987,
+  "lat": 20.2724106,
+  "lon": 85.7836548,
+  "tags": {
+    "name": "Naka Gate Chowk",
+    "name:or": "ନାକ ଗେଟ ଛକ",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 2445343000,
+  "lat": 20.2540484,
+  "lon": 85.7857655,
+  "tags": {
+    "name": "Kolathia Square",
+    "name:or": "କୋଳଥିଆ ଛକ ",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2449516666,
+  "lat": 20.2849829,
+  "lon": 85.8072767,
+  "tags": {
+    "name": "CRP Square",
+    "name:or": "ସିଆରପି ଛକ",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 2449516669,
+  "lat": 20.2731096,
+  "lon": 85.7953289,
+  "tags": {
+    "name": "Baramunda",
+    "name:or": "ବରମୁଣ୍ଡା",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 2450169688,
+  "lat": 20.2831912,
+  "lon": 85.8186698,
+  "tags": {
+    "addr:postcode": "751012",
+    "name": "Nayapalli",
+    "name:or": "ନୟାପଲ୍ଲୀ",
+    "place": "neighbourhood",
+    "postal_code": "751012"
+  }
+},
+{
+  "type": "node",
+  "id": 3141329288,
+  "lat": 20.2969696,
+  "lon": 85.8332624,
+  "tags": {
+    "name": "Acharya Vihar Square",
+    "name:or": "ଆଚାର୍ଯ୍ୟ ବିହାର ଛକ",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3141329289,
+  "lat": 20.2797670,
+  "lon": 85.7991939,
+  "tags": {
+    "name": "Fire Station Square",
+    "name:or": "ଫାୟାର ଷ୍ଟେସନ ଛକ",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3141329290,
+  "lat": 20.2897380,
+  "lon": 85.8154828,
+  "tags": {
+    "name": "Gandhi Chakka",
+    "name:or": "ଗାନ୍ଧୀ ଛକ",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3141329291,
+  "lat": 20.2953226,
+  "lon": 85.8248421,
+  "tags": {
+    "name": "Jayadev Vihar Square",
+    "name:or": "ଜୟଦେବ ବିହାର ଛକ",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3727012943,
+  "lat": 20.3565682,
+  "lon": 85.8381883,
+  "tags": {
+    "addr:housenumber": "Subhashree Enclave",
+    "addr:street": "Kalaharanga, Patia",
+    "building": "apartments",
+    "building:levels": "4"
+  }
+},
+{
+  "type": "node",
+  "id": 4156997238,
+  "lat": 20.3810543,
+  "lon": 85.8564909,
+  "tags": {
+    "addr:postcode": "751024",
+    "name": "Gandarpur",
+    "name:or": "ଗଣ୍ଡରପୁର ",
+    "place": "village",
+    "postal_code": "751024"
+  }
+},
+{
+  "type": "node",
+  "id": 4156997239,
+  "lat": 20.3732856,
+  "lon": 85.8638941,
+  "tags": {
+    "addr:postcode": "751031",
+    "name": "Kalyanpur",
+    "name:or": "କଲ୍ୟାଣପୁର",
+    "place": "village",
+    "postal_code": "751031"
+  }
+},
+{
+  "type": "node",
+  "id": 4613551889,
+  "lat": 20.2768485,
+  "lon": 85.8231165,
+  "tags": {
+    "name": "TA Battalion",
+    "name:or": "ଟିଏ ବାଟାଲିଅନ",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4613711496,
+  "lat": 20.2717734,
+  "lon": 85.8270737,
+  "tags": {
+    "name": "Unit-5",
+    "name:or": "ୟୁନିଟ-୫",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4613711497,
+  "lat": 20.2668439,
+  "lon": 85.8360811,
+  "tags": {
+    "name": "Unit-2",
+    "name:or": "ୟୁନିଟ-୨",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4613711498,
+  "lat": 20.2746128,
+  "lon": 85.8393125,
+  "tags": {
+    "name": "Unit-3",
+    "name:or": "ୟୁନିଟ-୩",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4613711499,
+  "lat": 20.2621079,
+  "lon": 85.8297916,
+  "tags": {
+    "name": "Unit-1",
+    "name:or": "ୟୁନିଟ-୧",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4613711500,
+  "lat": 20.2788178,
+  "lon": 85.8302852,
+  "tags": {
+    "name": "Unit-4",
+    "name:or": "ୟୁନିଟ-୪",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4613713239,
+  "lat": 20.2677846,
+  "lon": 85.8153154,
+  "tags": {
+    "name": "Unit-7",
+    "name:or": "ୟୁନିଟ-୭",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4613713293,
+  "lat": 20.2648301,
+  "lon": 85.8233948,
+  "tags": {
+    "name": "Unit-6",
+    "name:or": "ୟୁନିଟ-୬",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4615537252,
+  "lat": 20.2770618,
+  "lon": 85.8108288,
+  "tags": {
+    "name": "Unit-8",
+    "name:or": "ୟୁନିଟ-୮",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4615538411,
+  "lat": 20.2891146,
+  "lon": 85.8383075,
+  "tags": {
+    "name": "Unit-9",
+    "name:or": "ୟୁନିଟ-୯",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4615543366,
+  "lat": 20.2955903,
+  "lon": 85.8295307,
+  "tags": {
+    "addr:postcode": "751022",
+    "name": "Acharya Vihar",
+    "name:or": "ଆଚାର୍ଯ୍ୟ ବିହାର",
+    "place": "neighbourhood",
+    "postal_code": "751022"
+  }
+},
+{
+  "type": "node",
+  "id": 4615543367,
+  "lat": 20.2897735,
+  "lon": 85.8309130,
+  "tags": {
+    "name": "New AG Colony",
+    "name:or": "ନିଉ ଏଜି କଲୋନୀ",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4615543368,
+  "lat": 20.2833009,
+  "lon": 85.8318190,
+  "tags": {
+    "addr:postcode": "751022",
+    "name": "Madhusudan Nagar",
+    "name:or": "ମଧୁସୂଦନ ନଗର",
+    "place": "neighbourhood",
+    "postal_code": "751022"
+  }
+},
+{
+  "type": "node",
+  "id": 4615543369,
+  "lat": 20.2800781,
+  "lon": 85.8306410,
+  "tags": {
+    "name": "A G Colony",
+    "name:or": "ଏ ଜି କଲୋନୀ",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 6985771903,
+  "lat": 20.2303384,
+  "lon": 85.8287090,
+  "tags": {
+    "name": "Kapileshwar",
+    "name:or": "କପିଳେଶ୍ୱର",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 6985771917,
+  "lat": 20.2383012,
+  "lon": 85.8316755,
+  "tags": {
+    "name": "Old Town",
+    "name:or": "ଓଲ୍ଡ ଟାଉନ",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 6985772066,
+  "lat": 20.2288183,
+  "lon": 85.8526933,
+  "tags": {
+    "addr:postcode": "751002",
+    "name": "Sisupalgarh",
+    "name:or": "ଶିଶୁପାଳଗଡ଼",
+    "place": "suburb",
+    "postal_code": "751002",
+    "wikidata": "Q3485360"
+  }
+},
+{
+  "type": "node",
+  "id": 6985772969,
+  "lat": 20.2752608,
+  "lon": 85.8531761,
+  "tags": {
+    "addr:postcode": "751007",
+    "name": "Satya Nagar",
+    "name:or": "ସତ୍ୟ ନଗର",
+    "place": "suburb",
+    "postal_code": "751007"
+  }
+},
+{
+  "type": "node",
+  "id": 6986325403,
+  "lat": 20.2661224,
+  "lon": 85.7832241,
+  "tags": {
+    "addr:postcode": "751030",
+    "name": "Khandagiri",
+    "name:or": "ଖଣ୍ଡଗିରି",
+    "place": "suburb",
+    "postal_code": "751030"
+  }
+},
+{
+  "type": "node",
+  "id": 7149834305,
+  "lat": 20.2806048,
+  "lon": 85.9045457,
+  "tags": {
+    "addr:postcode": "752101",
+    "name": "Benupur",
+    "name:or": "ବେଣୁପୁର",
+    "place": "village",
+    "postal_code": "752101"
+  }
+},
+{
+  "type": "node",
+  "id": 7149873582,
+  "lat": 20.3669374,
+  "lon": 85.7672381,
+  "tags": {
+    "addr:postcode": "751024",
+    "name": "Chandaka",
+    "name:or": "ଚନ୍ଦକା",
+    "place": "village",
+    "postal_code": "751024"
+  }
+},
+{
+  "type": "node",
+  "id": 7149873583,
+  "lat": 20.2383616,
+  "lon": 85.7461452,
+  "tags": {
+    "addr:postcode": "751028",
+    "name": "Tamando",
+    "name:or": "ତମାଣ୍ଡୋ",
+    "place": "village",
+    "postal_code": "751028"
+  }
+},
+{
+  "type": "node",
+  "id": 7150739818,
+  "lat": 20.3937299,
+  "lon": 85.8254313,
+  "tags": {
+    "name": "Nandankanan",
+    "name:or": "ନନ୍ଦନକାନନ",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7150774791,
+  "lat": 20.2040111,
+  "lon": 85.8565664,
+  "tags": {
+    "name": "Uttara",
+    "name:or": "ଉତ୍ତରା",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10136643417,
+  "lat": 20.3571871,
+  "lon": 85.8386574,
+  "tags": {
+    "addr:street": "Kalaharanga, Patia",
+    "building": "apartments",
+    "building:levels": "4",
+    "name": "Bhagyalaxmi Enclave"
+  }
+},
+{
+  "type": "node",
+  "id": 10136643418,
+  "lat": 20.3591902,
+  "lon": 85.8380980,
+  "tags": {
+    "addr:housenumber": "Akruti Lifestyle",
+    "addr:street": "Kalaharanga, Patia",
+    "building": "apartments",
+    "building:levels": "4"
+  }
+},
+{
+  "type": "node",
+  "id": 11398718981,
+  "lat": 20.2683769,
+  "lon": 85.9286427,
+  "tags": {
+    "addr:postcode": "752102",
+    "name": "Bhingarapur",
+    "name:or": "ଭିଙ୍ଗାରପୁର",
+    "place": "village",
+    "postal_code": "752102"
+  }
+},
+{
+  "type": "node",
+  "id": 11398718992,
+  "lat": 20.2730618,
+  "lon": 85.9113425,
+  "tags": {
+    "addr:postcode": "752101",
+    "name": "Balikanthia",
+    "name:or": "ବାଲିକାନ୍ଥିଆ",
+    "place": "village",
+    "postal_code": "752101"
+  }
+},
+{
+  "type": "node",
+  "id": 12299311398,
+  "lat": 20.2483157,
+  "lon": 85.7718729,
+  "tags": {
+    "addr:postcode": "751019",
+    "name": "Shreekhetra Vihar",
+    "name:bn": "শ্রীক্ষেত্র বিহার",
+    "name:hi": "श्रीक्षेत्र विहार",
+    "name:or": "ଶ୍ରୀକ୍ଷେତ୍ର ବିହାର",
+    "place": "village",
+    "postal_code": "751019"
+  }
+},
+{
+  "type": "way",
+  "id": 236511871,
+  "center": {
+    "lat": 20.2676480,
+    "lon": 85.7625954
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "K7, Kalinga Nagar",
+    "name:or": "କେ୭, କଳିଙ୍ଗ ନଗର"
+  }
+},
+{
+  "type": "way",
+  "id": 236511873,
+  "center": {
+    "lat": 20.2559040,
+    "lon": 85.7782994
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Kandhagiri Enclave"
+  }
+},
+{
+  "type": "way",
+  "id": 236511875,
+  "center": {
+    "lat": 20.2581031,
+    "lon": 85.7770814
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Sri Satya Sai Enclave"
+  }
+},
+{
+  "type": "way",
+  "id": 236511878,
+  "center": {
+    "lat": 20.2669691,
+    "lon": 85.7690327
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Ghatikia",
+    "name:or": "ଘାଟିକିଆ"
+  }
+},
+{
+  "type": "way",
+  "id": 243379011,
+  "center": {
+    "lat": 20.2628648,
+    "lon": 85.7645058
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 243379017,
+  "center": {
+    "lat": 20.2623119,
+    "lon": 85.7645232
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 243379019,
+  "center": {
+    "lat": 20.2625881,
+    "lon": 85.7645165
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 243379033,
+  "center": {
+    "lat": 20.2631460,
+    "lon": 85.7644964
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 286062418,
+  "center": {
+    "lat": 20.2612617,
+    "lon": 85.7773359
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 286062419,
+  "center": {
+    "lat": 20.2607670,
+    "lon": 85.7769690
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 286062420,
+  "center": {
+    "lat": 20.2612203,
+    "lon": 85.7768973
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 286062421,
+  "center": {
+    "lat": 20.2607472,
+    "lon": 85.7774160
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 286085576,
+  "center": {
+    "lat": 20.2705715,
+    "lon": 85.8442570
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "10",
+    "name": "Chandrama Complex"
+  }
+},
+{
+  "type": "way",
+  "id": 287227916,
+  "center": {
+    "lat": 20.2698030,
+    "lon": 85.7835316
+  },
+  "tags": {
+    "building": "apartments",
+    "name": "Brindavan Enclave"
+  }
+},
+{
+  "type": "way",
+  "id": 379307204,
+  "center": {
+    "lat": 20.2426924,
+    "lon": 85.8048081
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 379307205,
+  "center": {
+    "lat": 20.2426564,
+    "lon": 85.8050450
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 379307206,
+  "center": {
+    "lat": 20.2426272,
+    "lon": 85.8051679
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 379307207,
+  "center": {
+    "lat": 20.2425262,
+    "lon": 85.8049118
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 379307208,
+  "center": {
+    "lat": 20.2424975,
+    "lon": 85.8050287
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 379307209,
+  "center": {
+    "lat": 20.2424652,
+    "lon": 85.8051598
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 387073949,
+  "center": {
+    "lat": 20.2873908,
+    "lon": 85.8139809
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 387073951,
+  "center": {
+    "lat": 20.2875410,
+    "lon": 85.8136818
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 388197970,
+  "center": {
+    "lat": 20.3512976,
+    "lon": 85.8243399
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 404417700,
+  "center": {
+    "lat": 20.3256042,
+    "lon": 85.8405747
+  },
+  "tags": {
+    "building": "apartments",
+    "name": "Harshapriya Enclave"
+  }
+},
+{
+  "type": "way",
+  "id": 404418175,
+  "center": {
+    "lat": 20.3266615,
+    "lon": 85.8406150
+  },
+  "tags": {
+    "building": "apartments",
+    "name": "DHPL Homes"
+  }
+},
+{
+  "type": "way",
+  "id": 468715617,
+  "center": {
+    "lat": 20.2702337,
+    "lon": 85.8473675
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "9"
+  }
+},
+{
+  "type": "way",
+  "id": 532383876,
+  "center": {
+    "lat": 20.3274758,
+    "lon": 85.8400272
+  },
+  "tags": {
+    "addr:city": "Bhubaneshwar",
+    "addr:postcode": "751017",
+    "addr:street": "Rangamatia Tala Sahi Road",
+    "building": "apartments",
+    "building:levels": "4",
+    "name": "Aparti Enclave"
+  }
+},
+{
+  "type": "way",
+  "id": 532385917,
+  "center": {
+    "lat": 20.3281350,
+    "lon": 85.8399916
+  },
+  "tags": {
+    "addr:city": "Bhubaneshwar",
+    "addr:postcode": "751017",
+    "addr:street": "Rangamatia Tala Sahi Road",
+    "building": "apartments",
+    "name": "Ahalya Enclave"
+  }
+},
+{
+  "type": "way",
+  "id": 585822167,
+  "center": {
+    "lat": 20.2815916,
+    "lon": 85.8261925
+  },
+  "tags": {
+    "addr:housenumber": "D25-D36",
+    "addr:street": "SBI Colony road",
+    "addr:unit": "4",
+    "building": "apartments",
+    "building:levels": "3",
+    "building:material": "brick",
+    "name": "SBI staff quarters D-block",
+    "opening_hours": "24/7",
+    "roof:levels": "3",
+    "roof:shape": "flat",
+    "source": "local knowledge",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 585822169,
+  "center": {
+    "lat": 20.2811726,
+    "lon": 85.8261144
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "SBI Staff quarters"
+  }
+},
+{
+  "type": "way",
+  "id": 585822179,
+  "center": {
+    "lat": 20.2807731,
+    "lon": 85.8272461
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "SBI staff quarters",
+    "operator": "State Bank of India",
+    "residential": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 585873959,
+  "center": {
+    "lat": 20.2810741,
+    "lon": 85.8262785
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "3",
+    "building:material": "brick",
+    "name": "SBI guest house",
+    "roof:levels": "3",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 585873961,
+  "center": {
+    "lat": 20.2820889,
+    "lon": 85.8258533
+  },
+  "tags": {
+    "building": "apartments",
+    "name": "Jyotsna Garden Apartment"
+  }
+},
+{
+  "type": "way",
+  "id": 585873963,
+  "center": {
+    "lat": 20.2824917,
+    "lon": 85.8261111
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 728999872,
+  "center": {
+    "lat": 20.3572936,
+    "lon": 85.8303382
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Mahabinayak Puram"
+  }
+},
+{
+  "type": "way",
+  "id": 746487586,
+  "center": {
+    "lat": 20.2711974,
+    "lon": 85.8184495
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Raj Bhavan"
+  }
+},
+{
+  "type": "way",
+  "id": 821310386,
+  "center": {
+    "lat": 20.2529947,
+    "lon": 85.7797881
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Krishna Vihar",
+    "residential": "gated"
+  }
+},
+{
+  "type": "way",
+  "id": 869011101,
+  "center": {
+    "lat": 20.3372951,
+    "lon": 85.8849642
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 869011102,
+  "center": {
+    "lat": 20.3351275,
+    "lon": 85.8866386
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 962285577,
+  "center": {
+    "lat": 20.3622557,
+    "lon": 85.8295289
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Subhadra Apartment",
+    "residential": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1073526919,
+  "center": {
+    "lat": 20.3364031,
+    "lon": 85.8277201
+  },
+  "tags": {
+    "building": "apartments",
+    "layer": "1",
+    "name": "Viswanath Enclave"
+  }
+},
+{
+  "type": "way",
+  "id": 1082942208,
+  "center": {
+    "lat": 20.2800102,
+    "lon": 85.8467269
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1086769542,
+  "center": {
+    "lat": 20.2610217,
+    "lon": 85.7775281
+  },
+  "tags": {
+    "addr:city": "Bhubaneswar Municipal Corporation",
+    "addr:postcode": "751030",
+    "addr:street": "NH-16 Byp Rd",
+    "landuse": "residential",
+    "name": "LIC JEEVAN ANAND APARTMENT",
+    "operator": "LIC",
+    "residential": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1125042877,
+  "center": {
+    "lat": 20.3166869,
+    "lon": 85.8841674
+  },
+  "tags": {
+    "addr:city": "Bhubaneswar",
+    "addr:district": "Khordha",
+    "addr:housenumber": "101-506",
+    "addr:postcode": "752101",
+    "addr:street": "Puri Main Canal Road",
+    "building": "apartments",
+    "building:flats": "30",
+    "building:levels": "5",
+    "name": "Mahima Plaza",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1220561571,
+  "center": {
+    "lat": 20.2817596,
+    "lon": 85.8257440
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1220561572,
+  "center": {
+    "lat": 20.2814128,
+    "lon": 85.8255687
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1220567546,
+  "center": {
+    "lat": 20.2765720,
+    "lon": 85.8264400
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1220567547,
+  "center": {
+    "lat": 20.2767197,
+    "lon": 85.8267465
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1220567548,
+  "center": {
+    "lat": 20.2768188,
+    "lon": 85.8265062
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1220567549,
+  "center": {
+    "lat": 20.2768310,
+    "lon": 85.8262475
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1220567550,
+  "center": {
+    "lat": 20.2770758,
+    "lon": 85.8263119
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1220567551,
+  "center": {
+    "lat": 20.2770512,
+    "lon": 85.8265690
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1220567552,
+  "center": {
+    "lat": 20.2770936,
+    "lon": 85.8268515
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1220567553,
+  "center": {
+    "lat": 20.2773040,
+    "lon": 85.8263803
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1220567554,
+  "center": {
+    "lat": 20.2775077,
+    "lon": 85.8269642
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1220567555,
+  "center": {
+    "lat": 20.2775443,
+    "lon": 85.8264473
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1220567556,
+  "center": {
+    "lat": 20.2781656,
+    "lon": 85.8268696
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1220567557,
+  "center": {
+    "lat": 20.2783450,
+    "lon": 85.8269169
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1220567558,
+  "center": {
+    "lat": 20.2784269,
+    "lon": 85.8266682
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1220567559,
+  "center": {
+    "lat": 20.2782038,
+    "lon": 85.8266187
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1220567560,
+  "center": {
+    "lat": 20.2774646,
+    "lon": 85.8266784
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "RBI Staff Quarters",
+    "residential": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1220573223,
+  "center": {
+    "lat": 20.3237714,
+    "lon": 85.8420399
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1220573224,
+  "center": {
+    "lat": 20.3239234,
+    "lon": 85.8424682
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1220573225,
+  "center": {
+    "lat": 20.3238796,
+    "lon": 85.8419046
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1228357335,
+  "center": {
+    "lat": 20.2826589,
+    "lon": 85.8262481
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1228357336,
+  "center": {
+    "lat": 20.2827967,
+    "lon": 85.8263790
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1228357338,
+  "center": {
+    "lat": 20.2843363,
+    "lon": 85.8257424
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1228357339,
+  "center": {
+    "lat": 20.2843662,
+    "lon": 85.8260686
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1228357340,
+  "center": {
+    "lat": 20.2845063,
+    "lon": 85.8263979
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1228357341,
+  "center": {
+    "lat": 20.2846023,
+    "lon": 85.8260391
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1228357342,
+  "center": {
+    "lat": 20.2845630,
+    "lon": 85.8257017
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1237478964,
+  "center": {
+    "lat": 20.2569422,
+    "lon": 85.8230829
+  },
+  "tags": {
+    "building": "apartments",
+    "name": "Siddhivinayak Enclave"
+  }
+},
+{
+  "type": "way",
+  "id": 1238819758,
+  "center": {
+    "lat": 20.3506773,
+    "lon": 85.7688127
+  },
+  "tags": {
+    "addr:city": "Bhubaneswar",
+    "addr:district": "Khurdha",
+    "addr:housenumber": "Galaxy Tower,Sundarpur",
+    "addr:postcode": "754005",
+    "addr:street": "Khandagiri - Chandaka Rd,",
+    "building": "apartments",
+    "building:flats": "4",
+    "building:levels": "4",
+    "name": "Galaxy Tower"
+  }
+},
+{
+  "type": "way",
+  "id": 1248127711,
+  "center": {
+    "lat": 20.2790677,
+    "lon": 85.7652599
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1302313528,
+  "center": {
+    "lat": 20.2492159,
+    "lon": 85.7708248
+  },
+  "tags": {
+    "addr:city": "Bhubaneswar Municipal Corporation",
+    "building": "apartments",
+    "building:colour": "#d4ffc2",
+    "building:levels": "4",
+    "height": "10",
+    "roof:colour": "#E5C9AA",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1302313529,
+  "center": {
+    "lat": 20.2494438,
+    "lon": 85.7710608
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "#d4ffc2",
+    "building:levels": "4",
+    "height": "10",
+    "roof:colour": "#E5C9AA",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1302313530,
+  "center": {
+    "lat": 20.2496530,
+    "lon": 85.7711302
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "#d4ffc2",
+    "building:levels": "4",
+    "height": "10",
+    "roof:colour": "#E5C9AA",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1302313531,
+  "center": {
+    "lat": 20.2494510,
+    "lon": 85.7714261
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "#d4ffc2",
+    "building:levels": "4",
+    "height": "10",
+    "roof:colour": "#E5C9AA",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1302313532,
+  "center": {
+    "lat": 20.2493664,
+    "lon": 85.7717258
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "#d4ffc2",
+    "building:levels": "4",
+    "height": "10",
+    "roof:colour": "#E5C9AA",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1302313533,
+  "center": {
+    "lat": 20.2488674,
+    "lon": 85.7708578
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "#d4ffc2",
+    "building:levels": "4",
+    "height": "10",
+    "roof:colour": "#E5C9AA",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1302313534,
+  "center": {
+    "lat": 20.2488877,
+    "lon": 85.7711711
+  },
+  "tags": {
+    "amenity": "community_centre",
+    "building": "apartments",
+    "building:colour": "#d4ffc2",
+    "building:levels": "4",
+    "club": "yes",
+    "community_centre": "community_hall",
+    "height": "10",
+    "roof:colour": "#E5C9AA",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1302313536,
+  "center": {
+    "lat": 20.2485796,
+    "lon": 85.7711744
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "#d4ffc2",
+    "building:levels": "4",
+    "height": "10",
+    "roof:colour": "#E5C9AA",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1302319380,
+  "center": {
+    "lat": 20.2497035,
+    "lon": 85.7725501
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "#f5ffa8",
+    "building:levels": "14",
+    "height": "35",
+    "roof:colour": "#fff7f2",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1302319381,
+  "center": {
+    "lat": 20.2496891,
+    "lon": 85.7728297
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "#f5ffa8",
+    "building:levels": "14",
+    "height": "35",
+    "roof:colour": "#fff7f2",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1302319382,
+  "center": {
+    "lat": 20.2493926,
+    "lon": 85.7723956
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "#f5ffa8",
+    "building:levels": "14",
+    "height": "35",
+    "roof:colour": "#fff7f2",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1302319383,
+  "center": {
+    "lat": 20.2490380,
+    "lon": 85.7723785
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "#f5ffa8",
+    "building:levels": "14",
+    "height": "35",
+    "roof:colour": "#fff7f2",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1302319384,
+  "center": {
+    "lat": 20.2489893,
+    "lon": 85.7727470
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "#f5ffa8",
+    "building:levels": "14",
+    "height": "35",
+    "roof:colour": "#fff7f2",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1302320321,
+  "center": {
+    "lat": 20.2490813,
+    "lon": 85.7712625
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Shreekhetra Residency",
+    "name:or": "ଶ୍ରୀକ୍ଷେତ୍ର ରେସିଡେନ୍ସି",
+    "residential": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1302320322,
+  "center": {
+    "lat": 20.2493007,
+    "lon": 85.7727647
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Shreekhetra Greenwood",
+    "name:or": "ଶ୍ରୀକ୍ଷେତ୍ର ଗ୍ରୀନଉଡ୍",
+    "residential": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1302717957,
+  "center": {
+    "lat": 20.2625331,
+    "lon": 85.7492170
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "#ffffff",
+    "building:levels": "6",
+    "height": "12",
+    "name": "S"
+  }
+},
+{
+  "type": "way",
+  "id": 1302717958,
+  "center": {
+    "lat": 20.2621379,
+    "lon": 85.7499903
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Trident Galaxy",
+    "name:or": "ଟ୍ରାଇଡେଣ୍ଟ୍ ଗାଲାକ୍ସି",
+    "residential": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1302717959,
+  "center": {
+    "lat": 20.2627298,
+    "lon": 85.7489309
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "#ffffff",
+    "building:levels": "6",
+    "height": "12",
+    "name": "T"
+  }
+},
+{
+  "type": "way",
+  "id": 1302717960,
+  "center": {
+    "lat": 20.2631508,
+    "lon": 85.7491042
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "#ffffff",
+    "building:levels": "6",
+    "height": "12",
+    "layer": "1",
+    "name": "U"
+  }
+},
+{
+  "type": "way",
+  "id": 1302717961,
+  "center": {
+    "lat": 20.2626612,
+    "lon": 85.7497211
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "#ffffff",
+    "building:levels": "6",
+    "height": "12",
+    "layer": "1",
+    "name": "E"
+  }
+},
+{
+  "type": "way",
+  "id": 1302717962,
+  "center": {
+    "lat": 20.2622965,
+    "lon": 85.7499225
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "#ffffff",
+    "building:levels": "6",
+    "height": "12",
+    "name": "F"
+  }
+},
+{
+  "type": "way",
+  "id": 1302717963,
+  "center": {
+    "lat": 20.2622262,
+    "lon": 85.7502470
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "#ffffff",
+    "building:levels": "6",
+    "height": "12",
+    "name": "G"
+  }
+},
+{
+  "type": "way",
+  "id": 1302717964,
+  "center": {
+    "lat": 20.2621408,
+    "lon": 85.7505714
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "#ffffff",
+    "building:levels": "6",
+    "height": "12",
+    "name": "H"
+  }
+},
+{
+  "type": "way",
+  "id": 1302717965,
+  "center": {
+    "lat": 20.2616864,
+    "lon": 85.7496484
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "#ffffff",
+    "building:levels": "6",
+    "height": "12",
+    "name": "A"
+  }
+},
+{
+  "type": "way",
+  "id": 1302717966,
+  "center": {
+    "lat": 20.2615337,
+    "lon": 85.7499432
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "#ffffff",
+    "building:levels": "6",
+    "height": "12",
+    "name": "B"
+  }
+},
+{
+  "type": "way",
+  "id": 1310991884,
+  "center": {
+    "lat": 20.2614198,
+    "lon": 85.7504292
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "#ffffff",
+    "building:levels": "6",
+    "height": "12"
+  }
+},
+{
+  "type": "way",
+  "id": 1310991885,
+  "center": {
+    "lat": 20.2620593,
+    "lon": 85.7508676
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "#ffffff",
+    "building:levels": "6",
+    "height": "12"
+  }
+},
+{
+  "type": "way",
+  "id": 1310991886,
+  "center": {
+    "lat": 20.2618347,
+    "lon": 85.7515626
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "#ffffff",
+    "building:levels": "6",
+    "height": "12"
+  }
+},
+{
+  "type": "way",
+  "id": 1310991887,
+  "center": {
+    "lat": 20.2616936,
+    "lon": 85.7518658
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "#ffffff",
+    "building:levels": "6",
+    "height": "12"
+  }
+},
+{
+  "type": "way",
+  "id": 1310991888,
+  "center": {
+    "lat": 20.2634406,
+    "lon": 85.7526639
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "#ffffff"
+  }
+},
+{
+  "type": "way",
+  "id": 1310991889,
+  "center": {
+    "lat": 20.2634944,
+    "lon": 85.7523514
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "#ffffff"
+  }
+},
+{
+  "type": "way",
+  "id": 1310991890,
+  "center": {
+    "lat": 20.2626995,
+    "lon": 85.7524686
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "#ffffff"
+  }
+},
+{
+  "type": "way",
+  "id": 1310991891,
+  "center": {
+    "lat": 20.2615157,
+    "lon": 85.7522155
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "#ffffff"
+  }
+},
+{
+  "type": "way",
+  "id": 1310991892,
+  "center": {
+    "lat": 20.2627651,
+    "lon": 85.7521628
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "#ffffff"
+  }
+},
+{
+  "type": "way",
+  "id": 1310991893,
+  "center": {
+    "lat": 20.2629431,
+    "lon": 85.7518696
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "#ffffff"
+  }
+},
+{
+  "type": "way",
+  "id": 1310991894,
+  "center": {
+    "lat": 20.2630024,
+    "lon": 85.7515495
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "#ffffff"
+  }
+},
+{
+  "type": "way",
+  "id": 1327271695,
+  "center": {
+    "lat": 20.2479883,
+    "lon": 85.7716074
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "#995200",
+    "building:levels": "4",
+    "height": "8",
+    "name": "Aroma Residency",
+    "name:or": "ଆରୋମା ରେସିଡେନ୍ସି",
+    "roof:colour": "#c4b399",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1327794862,
+  "center": {
+    "lat": 20.2472282,
+    "lon": 85.7720770
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "#6d7eab",
+    "building:levels": "5",
+    "height": "9",
+    "name": "Valery Enclave",
+    "name:or": "ଭାଲେରୀ ଏନକ୍ଲେଭ୍",
+    "roof:colour": "#696d58",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1329831328,
+  "center": {
+    "lat": 20.2434509,
+    "lon": 85.7697168
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "#fff047",
+    "building:levels": "5",
+    "height": "10",
+    "name": "Oro Heights",
+    "roof:colour": "#beb598",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1330196064,
+  "center": {
+    "lat": 20.2805206,
+    "lon": 85.8272435
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1330196065,
+  "center": {
+    "lat": 20.2806188,
+    "lon": 85.8270348
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1330196066,
+  "center": {
+    "lat": 20.2807471,
+    "lon": 85.8272744
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1330196070,
+  "center": {
+    "lat": 20.2462207,
+    "lon": 85.7724883
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "#ffda24",
+    "building:levels": "5",
+    "height": "10",
+    "name": "Siddhi Gyanesh Enclave",
+    "name:or": "ସିଦ୍ଧି ଜ୍ଞାନେଶ ଏନକ୍ଲେଭ"
+  }
+},
+{
+  "type": "way",
+  "id": 1330196081,
+  "center": {
+    "lat": 20.2634149,
+    "lon": 85.7543727
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1330196082,
+  "center": {
+    "lat": 20.2625113,
+    "lon": 85.7571248
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1330196083,
+  "center": {
+    "lat": 20.2629150,
+    "lon": 85.7561648
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Tata Ariana",
+    "residential": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1376418836,
+  "center": {
+    "lat": 20.2717537,
+    "lon": 85.7745677
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "7",
+    "height": "14",
+    "name": "78 Dreams"
+  }
+},
+{
+  "type": "way",
+  "id": 1377168357,
+  "center": {
+    "lat": 20.2559967,
+    "lon": 85.8262317
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "5",
+    "height": "10",
+    "name": "Royal Residency"
+  }
+},
+{
+  "type": "way",
+  "id": 1384088171,
+  "center": {
+    "lat": 20.3751975,
+    "lon": 85.8237185
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1384088172,
+  "center": {
+    "lat": 20.3751653,
+    "lon": 85.8237956
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1384088173,
+  "center": {
+    "lat": 20.3751111,
+    "lon": 85.8239289
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1384088174,
+  "center": {
+    "lat": 20.3750786,
+    "lon": 85.8240082
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1384088175,
+  "center": {
+    "lat": 20.3750468,
+    "lon": 85.8240883
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1384088176,
+  "center": {
+    "lat": 20.3750093,
+    "lon": 85.8241699
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1384088177,
+  "center": {
+    "lat": 20.3749754,
+    "lon": 85.8242477
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1384088178,
+  "center": {
+    "lat": 20.3749421,
+    "lon": 85.8243315
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1384088179,
+  "center": {
+    "lat": 20.3749044,
+    "lon": 85.8244106
+  },
+  "tags": {
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1491875693,
+  "center": {
+    "lat": 20.2519021,
+    "lon": 85.8231329
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Airport residential quaters",
+    "residential": "urban"
+  }
+},
+{
+  "type": "way",
+  "id": 1523890272,
+  "center": {
+    "lat": 20.2483603,
+    "lon": 85.8440667
+  },
+  "tags": {
+    "addr:city": "Bhubaneswar",
+    "addr:district": "Khurda",
+    "addr:housenumber": "F30",
+    "addr:postcode": "751014",
+    "addr:street": "BJB Nagar",
+    "building": "apartments",
+    "name": "Krishna Enclave"
+  }
+},
+{
+  "type": "way",
+  "id": 1530798987,
+  "center": {
+    "lat": 20.2467500,
+    "lon": 85.7564766
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "3"
+  }
+}
+
+  ]
+}
