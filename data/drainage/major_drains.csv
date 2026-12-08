@@ -1,11 +1,11 @@
-drain_no,name,starts,outfall,length_km,catchment_km2,source
-1,Patia,"Forest lake, Chandrasekharpur",Kuakhai (Daya West Canal crossing),4.32,16.93,BMC City Disaster Management Plan 2024
-2,Sainik School,Sainik School Road culvert,Gangua (joins drain 3 at railway bridges),1.13,1.44,BMC City Disaster Management Plan 2024
-3,OAP Area,Near Sainik School,Gangua (joins drain 2 at railway bridges),2.42,3.31,BMC City Disaster Management Plan 2024
-4,Vanivihar,Culvert near Bharatpur reserve forest,Gangua (Daya West Canal crossing),5.63,13.67,BMC City Disaster Management Plan 2024
-5,Laxmisagar,Culvert on Janpath,Gangua,3.13,3.66,BMC City Disaster Management Plan 2024
-6,Baragada,Railway bridges,Gangua,2.16,2.89,BMC City Disaster Management Plan 2024
-7,Kedargouri,Culvert on Airport Road,Gangua,4.34,9.46,BMC City Disaster Management Plan 2024
-8,Airport Area,Jokalandi Road,Gangua,4.33,12.99,BMC City Disaster Management Plan 2024
-9,Ghatikia,Culvert on NH-5,Gangua (Pokhariput railway bridge),4.24,12.55,BMC City Disaster Management Plan 2024
-10,Nicco Park,Lake near CRP Colony,Gangua,5.48,10.28,BMC City Disaster Management Plan 2024
+drain_no,name,starts,outfall,length_km,catchment_km2,places_served,source
+1,Patia,"Forest lake, Chandrasekharpur",Kuakhai (Daya West Canal crossing),4.32,16.93,"Patia, Chandrasekharpur, Damana, Mancheswar",BMC City Disaster Management Plan 2024
+2,Sainik School,Sainik School Road culvert,Gangua (joins drain 3 at railway bridges),1.13,1.44,Gadakan,BMC City Disaster Management Plan 2024
+3,OAP Area,Near Sainik School,Gangua (joins drain 2 at railway bridges),2.42,3.31,"Vani Vihar, Samanta Vihar, Garkana",BMC City Disaster Management Plan 2024
+4,Vanivihar,Culvert near Bharatpur reserve forest,Gangua (Daya West Canal crossing),5.63,13.67,"Nayapalli, Madhusudan Nagar, Vani Vihar, Pandara, Gadakan, Bhoi Nagar",BMC City Disaster Management Plan 2024
+5,Laxmisagar,Culvert on Janpath,Gangua,3.13,3.66,"Kesari Nagar, Charbatia, East Bargada",BMC City Disaster Management Plan 2024
+6,Baragada,Railway bridges,Gangua,2.16,2.89,"East Bargada, Laxmisagar, Ashok Nagar",BMC City Disaster Management Plan 2024
+7,Kedargouri,Culvert on Airport Road,Gangua,4.34,9.46,"Gautam Nagar, West Bargada, Nuagaon",BMC City Disaster Management Plan 2024
+8,Airport Area,Jokalandi Road,Gangua,4.33,12.99,"Baramunda, Jokalandi, Jagamara",BMC City Disaster Management Plan 2024
+9,Ghatikia,Culvert on NH-5,Gangua (Pokhariput railway bridge),4.24,12.55,"Aiginia, Dumduma, Jagamara, Pokhariput, Ghatikia",BMC City Disaster Management Plan 2024
+10,Nicco Park,Lake near CRP Colony,Gangua,5.48,10.28,"Madhusudan Nagar, Bhoinagar, Satya Nagar, Jharpada",BMC City Disaster Management Plan 2024

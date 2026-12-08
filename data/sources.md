@@ -28,6 +28,7 @@
 - Rainfall normals, JMA station 42971: https://ds.data.jma.go.jp/gmd/tcc/tcc/products/climate/normal/parts/NrmMonth_e.php?stn=42971
 
 ## City drainage
+- Pragativadi, 9 Aug 2026 (Satya Vihar and Palasuni flooding; BDA on Gangua width): https://pragativadi.com/water-yet-to-recede-from-lower-reaches-flood-continues-for-second-day-in-bhubaneswar/
 - BMC City Disaster Management Plan 2024 (major drain table): https://cms.bhubaneswarone.in/uploadDocuments/content/City_Disaster_Management_Plan_BMC_2024.pdf
 - CAG performance audit of storm water drainage and sewerage, Odisha (Report 8 of 2024): https://cag.gov.in/uploads/download_audit_report/2024/English_PA_SWD-&-SMS-06754649d967c42.35261715.pdf
 - Drain network lengths, May 2025: https://www.orissapost.com/cs-thrust-on-sustainable-solution-to-drainage-issues/

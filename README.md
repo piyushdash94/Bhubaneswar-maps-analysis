@@ -18,9 +18,11 @@ How a young neighbourhood on Bhubaneswar's lowest ground compares with the plann
 | Street grid order | 0.22 | same as Old Town; Sailashree Vihar 0.94 |
 | People per km² (2025 model) | about 11,400 | older colonies 14,000–18,600; city edge 900–8,000 |
 
-**The Gangua.** The channel on Satya Vihar's west edge is the Gangua, the city's main drain. It runs south past Palasuni to the Daya, and about 31 km² of the city drains into it above Satya Vihar. Its bed falls only about 0.3 m per km through the city. It is now the focus of a ₹8,736 crore revival, a ₹100.89 crore treatment plant, and a scheme to divert about 30% of the Chandaka catchment's floodwater to the Kuakhai. More channel capacity here would protect a larger share of homes than almost anywhere else in the city.
+**The Gangua.** The channel on Satya Vihar's west edge is the Gangua, the city's main drain. It runs south past Palasuni to the Daya, and about 31 km² of the city drains into it above Satya Vihar. Its bed falls only about 0.3 m per km through the city. It is now the focus of a 33 km revival (cost reported from over ₹800 crore to ₹8,736 crore), a ₹100.89 crore treatment plant, and a scheme to divert about 30% of the Chandaka catchment's floodwater to the Kuakhai. More channel capacity here would protect a larger share of homes than almost anywhere else in the city.
 
 **Drainage.** The city drains through ten numbered natural drains; nine end in the Gangua. Satya Vihar sits on the Gangua itself, just below where drain 4 joins, while the other areas sit near the top of their own drains. The local street drains (about 1,839 km city-wide) are not mapped in any open dataset.
+
+**Reported flooding.** In the 6–7 August 2026 rain (about 110 mm in 12 hours), news reports named Satya Vihar, Palasuni and Mancheswar's rural areas among the worst hit, with water on roads for two days. This matches the radar result.
 
 ## Repository layout
 
