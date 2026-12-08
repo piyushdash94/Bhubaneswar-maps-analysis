@@ -54,10 +54,10 @@ def boxpop(la,lo):
     w=_fb(lo-.0048,la-.0045,lo+.0048,la+.0045,transform=t).round_offsets().round_lengths();return float(a[w.row_off:w.row_off+w.height,w.col_off:w.col_off+w.width].clip(0).sum())
 boxes=[('Satya Vihar',20.3121,85.8678,'study'),('Old Town',20.2383,85.8317,'study'),('Saheed Nagar',20.2895,85.8485,'study'),('Nayapalli',20.2832,85.8187,'study'),('Sailashree Vihar',20.3325,85.8090,'study'),('Patia',20.3604,85.8248,'study'),
        ('Khandagiri',20.2661,85.7832,'ref'),('Sisupalgarh',20.2288,85.8527,'ref'),('Benupur',20.2806,85.9045,'ref'),('Kalyanpur',20.3733,85.8639,'ref'),
-       ('Satya Nagar',20.2696,85.8496,'hot'),('Govind Vihar',20.2838,85.8596,'hot')]
+       ('Laxmisagar',20.2685,85.8485,'hot'),('Badagada',20.2490,85.8505,'hot')]
 vals={n:boxpop(la,lo) for n,la,lo,k in boxes}
 fixed=[];obs=[]
-side={'Nayapalli':'L','Benupur':'B','Khandagiri':'B','Kalyanpur':'B','Sisupalgarh':'R','Satya Nagar':'L','Govind Vihar':'RB'}
+side={'Nayapalli':'L','Benupur':'B','Khandagiri':'B','Kalyanpur':'B','Sisupalgarh':'R','Laxmisagar':'L','Badagada':'R'}
 for n,la,lo,k in boxes:
     bx0,by0=ML.rel([lo-.0048],[la-.0045]);bx1,by1=ML.rel([lo+.0048],[la+.0045]);h=n=='Satya Vihar';ref=k=='ref';hot=k=='hot'
     ax.add_patch(plt.Rectangle((bx0[0],by0[0]),bx1[0]-bx0[0],by1[0]-by0[0],fill=False,ec='#0b5d1e' if ref else ('#111'),ls='--' if ref else (':' if hot else '-'),lw=4 if h else (2.2),zorder=8,path_effects=[pe.withStroke(linewidth=7 if h else 4.5,foreground='white')]))
@@ -65,12 +65,12 @@ for n,la,lo,k in boxes:
     lx,ly,ha_,va_={'R':(bx1[0]+120,by1[0]-40,'left','top'),'RB':(bx1[0]+120,by0[0]+60,'left','top'),'L':(bx0[0]-120,by1[0]-40,'right','top'),'B':(bx0[0]+(bx1[0]-bx0[0])/2,by0[0]-120,'center','top')}[sd]
     fixed.append(ax.text(lx,ly,f"{n}\n~{vals[n]/1000:.1f}k people",ha=ha_,va=va_,fontsize=12.5,weight='bold' if (h or hot) else 'normal',style='italic' if ref else 'normal',color=HOME if h else ('#0b5d1e' if ref else ('#a50026' if hot else '#111')),zorder=9,bbox=dict(fc='white',ec='none',alpha=.92,pad=1.8)))
     obs+=[(bx0[0]+i_*(bx1[0]-bx0[0])/3,by0[0]+j_*(by1[0]-by0[0])/3) for i_ in range(4) for j_ in range(4)]
-for lo,la,tt,rot in [(85.8722,20.2540,'NH316',86),(85.8790,20.3300,'NH16',70)]:
+for lo,la,tt,rot in [(85.8728,20.2665,'NH316',86),(85.8790,20.3300,'NH16',70)]:
     xx,yy=ML.rel([lo],[la]);fixed.append(ax.text(xx[0],yy[0],tt,fontsize=11,color='#222',rotation=rot,ha='center',va='center',weight='bold',zorder=12,path_effects=[pe.withStroke(linewidth=3.2,foreground='white')]))
 xa,ya=ML.rel([W],[S_]);xb,yb=ML.rel([E],[N]);ax.set_xlim(xa[0],xb[0]);ax.set_ylim(ya[0],yb[0]);ax.set_aspect('equal');ax.set_xticks([]);ax.set_yticks([])
 for s_ in ax.spines.values(): s_.set_visible(True)
 ax.plot([xa[0]+600,xa[0]+2600],[ya[0]+600]*2,color='black',lw=4);fixed.append(ax.text(xa[0]+1600,ya[0]+800,'2 km',ha='center',fontsize=11))
-skipn={n for n,_,_,_ in boxes}|{'Unit-4','Rly Station'}
+skipn={n for n,_,_,_ in boxes}|{'Unit-4','Rly Station','Satya Nagar'}
 items=[(ML.rel([lo],[la])[0][0],ML.rel([lo],[la])[1][0],n) for n,(lo,la) in ML.PLACES.items() if n not in skipn]
 ML.place_labels_noverlap(ax,items,fixed_texts=fixed,obstacles_xy=obs,fs=11)
 cb=fig.colorbar(im,cax=cax,orientation='horizontal',ticks=BND,spacing='uniform');cb.set_ticklabels(['1','10','25','50','75','100','125','150','190+']);cb.set_label('People per hectare (one 100 m × 100 m square), 2025 model',fontsize=12)
