@@ -8,7 +8,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,600;0,8..60,700;1,8..60,600&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 /* Theme: a field survey of the monsoon city. Paper + ink navy, water blue, laterite brown for high ground, one signal orange for "home".
-   Layout: hero illustration → short answer → glance tiles → live cross-section → story chapters, each opened by a numbered band. */
+   Layout: hero illustration → short answer → glance tiles → what this means → story chapters (live cross-section in chapter 3), each opened by a numbered band. */
 :root{
   --paper:#f4f6f5; --ink:#15232d; --muted:#55636c; --rule:#d3dcdf; --card:#ffffff;
   --accent:#2a5c7d; --water:#2f7fc1; --laterite:#a5643a; --home:#d9622b; --gold:#b08d1a;
@@ -207,8 +207,8 @@ a:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(
     <path d="M-20 220 C170 180 290 270 440 230 S680 170 820 220"/>
   </svg>
   <span class="eyebrow">A data story about one Bhubaneswar neighbourhood</span>
-  <h1>Satya Vihar: a young neighbourhood on the city's lowest ground</h1>
-  <p class="dek">How a stretch of farmland beside the Kuakhai became a busy neighbourhood, how it compares with Bhubaneswar's planned colonies and its 1,000-year-old Old Town, and what the next five years of city plans could change.</p>
+  <h1>Satya Vihar: a growing neighbourhood beside the Gangua</h1>
+  <p class="dek">How farmland between the Gangua and the Kuakhai became the fastest-growing of the areas compared here, how it compares with the planned colonies and the 1,000-year-old Old Town, and what the next five years of city plans could bring.</p>
   <p class="meta">Prepared for Piyush Dash · Updated 8 December 2026 · Satellite data 2000–2026 · Tap any picture to enlarge</p>
   <figure class="scene">
     <svg viewBox="0 0 800 300" role="img" aria-label="Illustration of Bhubaneswar from west to east: laterite uplands with the planned capital and Old Town's temples, sloping down to planned colonies, then Satya Vihar's houses on low ground between a canal and the Kuakhai river embankment.">
@@ -250,7 +250,7 @@ a:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(
 <section aria-labelledby="short-h">
   <div class="short">
     <h2 id="short-h">The short answer</h2>
-    <p>Satya Vihar is one of Bhubaneswar's fastest-growing neighbourhoods. It runs cooler than the city average, keeps more green space than the older colonies, and is less crowded than them. It sits on low ground beside the Gangua, the city's main drain, so heavy rain is its main challenge. The outlook is good: the Gangua is now the focus of the city's biggest drainage investment, the Palasuni bridge and the ring road will improve access by 2027–2029, and the open strip beside the channel is still there to work with.</p>
+    <p>Satya Vihar is the fastest-growing of the six areas in this study. It runs cooler than the city average, keeps more green space than the older colonies, and is less crowded than them. It sits on low ground beside the Gangua, the city's main drain, so heavy rain is its main challenge. The outlook is good: the Gangua is now the focus of the city's biggest drainage investment, the Palasuni bridge and the ring road will improve access by 2027–2029, and the open strip beside the channel is still there to work with.</p>
   </div>
 </section>
 
@@ -268,26 +268,12 @@ a:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(
   </ul>
 </section>
 
-<section aria-labelledby="live-h">
-  <h2 id="live-h">Try it: raise the water</h2>
-  <p>This is the real ground profile through your home, west to east, from satellite elevation data. Drag the slider to raise the water in the Gangua and the Kuakhai, and see how much of each locality sits below that level.</p>
-  <div class="live">
-    <div class="ctrl">
-      <label for="lvl">Water level above the drain bed</label>
-      <input type="range" id="lvl" min="0" max="3" step="0.1" value="1.5" aria-describedby="lvlout">
-      <div id="lvlout" class="readout" aria-live="polite">1.5 m</div>
-    </div>
-    <svg id="xsec" viewBox="0 0 720 330" role="img" aria-label="Cross-section through Satya Vihar with water filling the Gangua and low ground up to the chosen level"></svg>
-    <div class="bars" id="bars" aria-label="Share of each locality below the chosen water level"></div>
-    <p class="hint">Bars use each locality's whole 1&nbsp;km box. Elevation data is precise to about a metre, so read the pattern rather than exact thresholds.</p>
-  </div>
-</section>
 
 <section aria-labelledby="means-h">
   <h2 id="means-h">What this means</h2>
   <ol class="means">
     <li><b>The risk comes from ground level.</b> Water rises here when the Gangua and the Kuakhai run high. About 31&nbsp;km² of the city drains into the Gangua above Satya Vihar.</li>
-    <li><b>Small changes in water level matter a lot.</b> Between 1.5&nbsp;m and 2&nbsp;m above the drain bed, the share of the locality within reach jumps from 47% to 78%. The flip side is encouraging: even modest gains in drain capacity protect a large share of homes.</li>
+    <li><b>Small gains go a long way.</b> Because the ground is so flat, a little more channel capacity protects a large share of homes (try the water slider in chapter 3).</li>
     <li><b>Plans for 2026–2031 help on both fronts.</b> The Gangua revival, a treatment plant and a scheme to divert about 30% of Chandaka's floodwater to the Kuakhai all target the channel next door. The Palasuni bridge (2027), the skywalk and the ring road (about 2029) ease traffic. The city's new drainage master plan is still being finalised, so there is time for this area to be included.</li>
     <li><b>Worth keeping an eye on:</b> how the Gangua revival treats open banks and bridges, any new road or bridge on the floodplain, and whether the open strip by the channel stays open.</li>
   </ol>
@@ -415,6 +401,19 @@ a:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(
     <img src="{{RANK}}" alt="Ranked chart: Satya Vihar at 1.6 metres is lowest; news-reported waterlogging places and Old Town sit between 4 and 16 metres.">
     <figcaption><b>Lowest of all 16 places checked,</b> including the six localities and ten places named in waterlogging news.</figcaption>
   </figure>
+  <h3 id="live-h">Try it: raise the water</h3>
+  <p>Here is the real ground profile through Satya Vihar, west to east, from satellite elevation data. Raise the water in the Gangua and the Kuakhai and watch how much of each area it reaches.</p>
+  <div class="live">
+    <div class="ctrl">
+      <label for="lvl">Water level above the drain bed</label>
+      <input type="range" id="lvl" min="0" max="3" step="0.1" value="1.5" aria-describedby="lvlout">
+      <div id="lvlout" class="readout" aria-live="polite">1.5 m</div>
+    </div>
+    <svg id="xsec" viewBox="0 0 720 330" role="img" aria-label="Cross-section through Satya Vihar with water filling the Gangua and low ground up to the chosen level"></svg>
+    <div class="bars" id="bars" aria-label="Share of each locality below the chosen water level"></div>
+    <p class="hint">Bars use each locality's whole 1&nbsp;km box. Elevation data is precise to about a metre, so read the pattern rather than exact thresholds.</p>
+  </div>
+  <p>Between 1.5&nbsp;m and 2&nbsp;m, the share of Satya Vihar within reach jumps from 47% to 78%; the other areas stay below about a third. The same steepness works in Satya Vihar's favour: a modest gain in channel capacity protects a large share of homes.</p>
   <h3>Does it depend on what counts as a drain?</h3>
   <p>Height above drain is measured to the channel that rain from each spot actually flows into, following the slope. None of the six areas drains to the Kuakhai: every one ends at a channel with 2–31&nbsp;km² of land upstream. The figures above count a line as a channel once 2&nbsp;km² drains into it. Counting smaller streams as well, or using the drains mapped on OpenStreetMap, changes the numbers for the high-ground areas, but not the order.</p>
   <div class="tablewrap">
