@@ -1,6 +1,7 @@
 # Sources
 
 ## Open datasets
+- US Army Map Service, India and Pakistan 1:250,000 (Series U502), sheet NF 45-14 Cuttack, compiled 1954 from Survey of India 1929–31, printed 1959; University of Texas Perry-Castañeda Library: https://maps.lib.utexas.edu/maps/ams/india/
 - Copernicus GLO-30 DEM (elevation)
 - Sentinel-2 L2A through Earth Search STAC (green cover, 2017–2026)
 - Landsat Collection 2 Level-2 through Microsoft Planetary Computer (surface temperature; long-run greenness)

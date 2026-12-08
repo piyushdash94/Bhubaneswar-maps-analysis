@@ -329,7 +329,7 @@ a:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(
         <figcaption id="gcap">Satya Vihar, 1 km box</figcaption>
       </figure>
     </div>
-    <p class="hint">Old Town is far older than this axis: the Lingaraj temple dates from about 1050&nbsp;CE. Population: census counts 1951–2011; after 2011, the draft 2040 plan's growth path (a satellite-based model puts 2025 nearer 14 lakh). Census 2027 will give the first new count. Images: Landsat 5 (USGS, 30&nbsp;m) for 1990–2009, Esri World Imagery archive for 2010–2026.</p>
+    <p class="hint">Old Town is far older than this axis: the Lingaraj temple dates from about 1050&nbsp;CE. Population: census counts 1951–2011; after 2011, the draft 2040 plan's growth path (a satellite-based model puts 2025 nearer 14 lakh). Census 2027 will give the first new count. Pictures: a 1950s US Army Map Service map (University of Texas map library) for 1948–1989, Landsat 5 (USGS, 30&nbsp;m) for 1990–2009, Esri World Imagery archive for 2010–2026; pre-2017 images contrast-enhanced.</p>
   </div>
   <figure>
     <img src="{{PLANMAP}}" alt="Reference map of Bhubaneswar with highways, main roads, railway, the Kuakhai river and Gangua canal. It marks the six study areas (Satya Vihar, Old Town, Saheed Nagar, Nayapalli, Sailashree Vihar, Patia), the nine capital units, Housing Board colonies, BDA schemes and landmarks such as the Lingaraj temple, the railway stations, the airport, Utkal University and KIIT. Low ground is shaded pale blue.">
@@ -807,7 +807,7 @@ a:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(
     else if(y>=2010){bx.style.display='';document.getElementById('gsv').textContent='Filling in';document.getElementById('gsvn').textContent='Satya Vihar: see the picture';}else bx.style.display='none';
     var ev=document.getElementById('gev');ev.innerHTML='';G.events.filter(function(e){return e[0]<=y;}).slice(-4).forEach(function(e,i,a){var li=document.createElement('li');li.textContent=e[0]+': '+e[1];if(i===a.length-1)li.className='now';ev.appendChild(li);});
     var im=null;G.imgs.forEach(function(m){if(m[0]<=y)im=m;});
-    if(im){img.style.display='';none.style.display='none';img.src=im[2];img.alt=(im[3]?'Landsat satellite view, 3 km around Satya Vihar, ':'Satellite view of Satya Vihar, ')+im[1];cap.textContent=im[3]?('Landsat 5, '+im[1]+': 30 m pixels, so only fields, water and large patches show. 3 km view; white box = the 1 km study area.'):('Satya Vihar, 1 km box. Image captured '+im[1]+'.');}
+    if(im){img.style.display='';none.style.display='none';img.src=im[2];img.alt=im[3]==='map'?'1950s topographic map of the area around today\'s Satya Vihar':(im[3]?'Landsat satellite view, 3 km around Satya Vihar, ':'Satellite view of Satya Vihar, ')+im[1];cap.textContent=im[3]==='map'?'US Army Map Service map, compiled 1954 from Survey of India sheets of 1929–31 (10 km view). The Kuakhai, the railway, Mancheswar and scattered villages; the orange box marks roughly where Satya Vihar is today.':im[3]?('Landsat 5, '+im[1]+': 30 m pixels, so only fields, water and large patches show. 3 km view; white box = the 1 km study area.'):('Satya Vihar, 1 km box. Image captured '+im[1]+'.');}
     else{img.style.display='none';none.style.display='grid';cap.textContent='Before high-resolution imagery';}
   }
   inp.addEventListener('input',upd);upd();
