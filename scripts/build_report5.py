@@ -2,6 +2,15 @@ import json,base64,math,io
 from PIL import Image
 S='/home/claude/sv/'
 osm=json.load(open(S+'osm_results.json'));tr=json.load(open(S+'trend.json'))
+# street metrics v2 (fresh OSM Dec 2026 + Overture 2026-11-18, simplified/consolidated graph, 9 shifted boxes)
+_v2=json.load(open('/home/claude/streets2/street_metrics2.json'))
+for _n in list(osm):
+    _k=_n.replace(' (home)','')
+    if _k not in _v2 or 'osm' not in _v2[_k]: continue
+    _o=_v2[_k]['osm'];_b=_o['bins']
+    osm[_n].update({'orientation_order':_o['order_w'],'dead_end_share':_o['dead_end_share'],'intersections_per_km2':_o['intersections_km2'],
+      'road_km_per_km2':_o['road_km_km2'],'orientation_bins':[_b[i]+_b[i+18] for i in range(18)],'order_range':_o['order_w_range'],
+      'four_way':_o['four_way_share'],'ov_inter':_v2[_k]['overture']['intersections_km2'],'ov_order':_v2[_k]['overture']['order_w']})
 yrs=list(range(2017,2027))
 order=['Satya Vihar (home)','Old Town','Patia','Nayapalli','Saheed Nagar','Sailashree Vihar']
 label={'Satya Vihar (home)':'Satya Vihar','Patia':'Patia','Nayapalli':'Nayapalli','Saheed Nagar':'Saheed Nagar','Sailashree Vihar':'Sailashree Vihar','Old Town':'Old Town'}
@@ -47,7 +56,7 @@ def cell(v,fmt,best,worst,higher_better):
 rows=''
 for n in order:
     o=osm[n];t=tr[n]
-    rows+=f'<tr class="{"home" if "home" in n else ""}"><th scope="row">{label[n]}<small>{kind[n]}</small></th><td class="num">{o["orientation_order"]:.2f}</td><td class="num">{o["dead_end_share"]*100:.0f}%</td><td class="num">{o["intersections_per_km2"]:.0f}</td><td class="num">{o["road_km_per_km2"]:.0f}</td><td class="num">{t["last3"]*100:.0f}%</td><td class="num">{t["slope_pts_per_yr"]:+.1f}</td></tr>'
+    rows+=f'<tr class="{"home" if "home" in n else ""}"><th scope="row">{label[n]}<small>{kind[n]}</small></th><td class="num">{o["orientation_order"]:.2f}<small>{o["order_range"][0]:.2f}–{o["order_range"][1]:.2f}</small></td><td class="num">{o["dead_end_share"]*100:.0f}%</td><td class="num">{o["intersections_per_km2"]:.0f}</td><td class="num">{o["road_km_per_km2"]:.0f}</td><td class="num">{t["last3"]*100:.0f}%</td><td class="num">{t["slope_pts_per_yr"]:+.1f}</td></tr>'
 sv,ref=tr['Satya Vihar (home)'],None
 html=open('/home/claude/scripts/template5.html').read()
 

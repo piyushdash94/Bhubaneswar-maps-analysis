@@ -20,7 +20,7 @@ C18,Gangua,Wastewater treatment plant at the Daya confluence,"₹100.89 crore, M
 C19,Gangua,Monsoon share of rainfall,"75% of 1,688 mm falls June–September",external,https://ds.data.jma.go.jp/gmd/tcc/tcc/products/climate/normal/parts/NrmMonth_e.php?stn=42971,"JMA climate normals, station 42971"
 C20,Roads,"Palasuni bridge over the Gangua, 4 to 6 lanes","₹50 crore, 240 m",external,https://odishabytes.com/bridge-on-bhubaneswars-gangua-nala-to-be-widened-to-6-lanes-informs-aparajita-sarangi,
 C21,Roads,Road length in the Satya Vihar box,"16.7 km, 93% local lanes",analysis,data/terrain_flood/detail_metrics.json,OpenStreetMap
-C22,Streets,Satya Vihar street grid is as irregular as Old Town's,"Orientation order 0.22 (Old Town 0.22, Sailashree 0.94); dead ends 33%",analysis,data/streets/osm_results.json,Boeing orientation order
+C22,Streets,Satya Vihar street grid is as irregular as Old Town's,"Orientation order 0.19 (box shifted ±250 m: 0.17–0.28); Old Town 0.18; Sailashree 0.94; dead ends 36%; Overture cross-check within 0.03",analysis,data/streets/street_metrics2.json,"Boeing 2019 orientation order on OSMnx-simplified graph, intersections consolidated at 8 m; OSM Dec 2026 + Overture 2026-11-18.0"
 C23,Heat,Satya Vihar is cooler than the area median,"−0.85 °C (95% CI −0.97 to −0.70), no trend (Mann–Kendall p=0.78)",analysis,data/satellite/lst_summary.json,"Landsat C2 L2 surface temperature, Mar–May"
 C24,People,Census population history,"16,512 (1951) → 837,737 (2011)",external,https://www.dailypioneer.com/2020/state-editions/bbsr-needs-more-native-trees-to-curb-air-pollution.html,city figures
 C25,People,2040 projection,13.72 lakh for the municipal area,external,https://odishabytes.com/bda-set-to-modify-old-cdp-for-bhubaneswar-with-2040-in-mind,

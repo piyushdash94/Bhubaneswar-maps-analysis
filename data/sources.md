@@ -1,6 +1,8 @@
 # Sources
 
 ## Open datasets
+- Overture Maps Foundation, transportation theme (segments), release 2026-11-18.0 (OpenStreetMap + TomTom), via the `overturemaps` Python CLI: https://docs.overturemaps.org/guides/transportation
+- Boeing, G. (2019). Urban Spatial Order: Street Network Orientation, Configuration, and Entropy. Applied Network Science 4, 67. https://doi.org/10.1007/s41109-019-0189-1
 - US Army Map Service, India and Pakistan 1:250,000 (Series U502), sheet NF 45-14 Cuttack, compiled 1954 from Survey of India 1929–31, printed 1959; University of Texas Perry-Castañeda Library: https://maps.lib.utexas.edu/maps/ams/india/
 - Copernicus GLO-30 DEM (elevation)
 - Sentinel-2 L2A through Earth Search STAC (green cover, 2017–2026)

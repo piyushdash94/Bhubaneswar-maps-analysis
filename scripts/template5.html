@@ -375,7 +375,7 @@ a:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(
     <figcaption><b>How high each layer sits</b> above the nearest large drain (2&nbsp;km² or more draining into it). Count small streams as drains and the high-ground figures roughly halve; Satya Vihar stays under 2&nbsp;m either way (chapter 3).</figcaption>
   </figure>
   <div class="callout">
-    <p><span class="tagx old">Old Town as a reference</span>Its lanes are as irregular as Satya Vihar's (grid order 0.22 for both), yet its flood hazard is low because it sits high. Street layout affects getting around; ground level decides where water goes.</p>
+    <p><span class="tagx old">Old Town as a reference</span>Its lanes are as irregular as Satya Vihar's (grid order about 0.2 for both), yet its flood hazard is low because it sits high. Street layout affects getting around; ground level decides where water goes.</p>
   </div>
   <a class="backtop" href="#short-h">Back to the summary</a>
 </section>
@@ -665,6 +665,12 @@ a:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(
   <p class="key"><svg class="icon"><use href="#i-info"/></svg><span><b>Key point:</b> Satya Vihar's lanes, like the Old Town's, run in many directions. The planned colonies have a clear grid with few dead ends, so traffic, pipes and fire engines have more than one way through.</span></p>
   <div class="roses">{{ROSES}}</div>
   <p class="hint">Each rose shows which compass directions the streets run in. A planned grid gives four sharp spikes; a layout grown over time gives a blur. "Order" runs from 0 (random) to 1 (perfect grid).</p>
+  <details class="method"><summary>How these are measured, and how sure they are</summary>
+    <p><b>Data:</b> OpenStreetMap downloaded in December 2026, checked against Overture Maps (November 2026 release), which adds TomTom roads to OpenStreetMap.</p>
+    <p><b>Method</b> (Boeing 2019, with OSMnx): streets are joined into junction-to-junction links, and junction points within 8&nbsp;m are merged so one crossing counts once. Grid order comes from the spread of link directions in 36 slices of 10°, weighted by length: 1 means all streets in four directions, 0 means every direction equally.</p>
+    <p><b>Sensitivity:</b> each box was also measured shifted 250&nbsp;m in eight directions; the small figures under the grid order give that range. Patia's order swings most (0.13–0.57); Satya Vihar stays low in every position (0.17–0.28).</p>
+    <p><b>Cross-check:</b> Overture gives the same grid order to within 0.03 for every area and the same ranking. It finds more lanes in the unplanned areas (about 2&nbsp;km extra in Satya Vihar's box, from TomTom), so junction counts there are likely a little low in OpenStreetMap.</p>
+  </details>
   <div class="tablewrap">
   <table>
     <thead><tr><th>Locality</th><th class="num">Grid order (0–1)</th><th class="num">Dead-end share</th><th class="num">Junctions per km²</th><th class="num">Road km per km²</th><th class="num">Built over, 2024–26</th><th class="num">Change, points per year</th></tr></thead>
