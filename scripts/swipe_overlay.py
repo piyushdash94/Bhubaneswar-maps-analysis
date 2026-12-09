@@ -42,6 +42,31 @@ svg+= [f'<path d="{d}" fill="none" stroke="#fff6d8" stroke-opacity=".75" stroke-
 svg+= [f'<path d="{d}" fill="none" stroke="#000" stroke-opacity=".35" stroke-width="9" stroke-linecap="round"/><path d="{d}" fill="none" stroke="#ffcf5c" stroke-width="4.5" stroke-linecap="round"/>' for d in roads['major']]
 svg+= [f'<path d="{d}" fill="none" stroke="#000" stroke-opacity=".4" stroke-width="12" stroke-linecap="round"/><path d="{d}" fill="none" stroke="#ff8a3d" stroke-width="7" stroke-linecap="round"/>' for d in roads['trunk']]
 svg+= [f'<path d="{d}" fill="none" stroke="#062a4a" stroke-opacity=".5" stroke-width="10" stroke-linecap="round"/><path d="{d}" fill="none" stroke="#38b6ff" stroke-width="5.5" stroke-linecap="round"/>' for d in gang]
+# lanes found only in Overture 2026-11 (not in the OSM extract used here)
+import geopandas as _gpd
+for geom in _gpd.read_file('/home/claude/streets2/new_lanes_home.geojson').geometry:
+    for part in getattr(geom,'geoms',[geom]):
+        pts=list(part.coords)
+        if any(inb(q) for q in pts): svg.append(f'<path d="{path(pts)}" fill="none" stroke="#000" stroke-opacity=".45" stroke-width="6" stroke-linecap="round"/><path d="{path(pts)}" fill="none" stroke="#a6ff4d" stroke-width="3" stroke-linecap="round"/>')
+# flow arrows on the mapped Gangua channels (OpenStreetMap draws waterways in the direction of flow)
+def arrow_at(pts,t):
+    q=[P(lo,la) for lo,la in pts];L=[0]
+    for i in range(len(q)-1): L.append(L[-1]+math.hypot(q[i+1][0]-q[i][0],q[i+1][1]-q[i][1]))
+    d=t*L[-1];i=max(k for k in range(len(q)-1) if L[k]<=d)
+    (x0,y0),(x1,y1)=q[i],q[i+1];f=(d-L[i])/max(L[i+1]-L[i],1e-6);x,y=x0+(x1-x0)*f,y0+(y1-y0)*f;a=math.degrees(math.atan2(y1-y0,x1-x0))
+    if not(0<x<Wd and 0<y<Ht): return ''
+    return f'<path d="M-11,-9 L11,0 L-11,9 Z" transform="translate({x:.0f},{y:.0f}) rotate({a:.0f})" fill="#38b6ff" stroke="#062a4a" stroke-width="2"/>'
+G=lambda i:[(p['lon'],p['lat']) for p in ww[i]['geometry']]
+main=G(744278062);clip=[q for q in main if inb(q)]
+for t in (.35,.75): svg.append(arrow_at(clip,t))
+west=G(1535665094)+G(1535665095)+G(746487532)+G(1535665097)+G(1535665096)
+for t in (.82,.95): svg.append(arrow_at(west,t))
+down=[q for q in G(594234968) if inb(q)]
+svg.append(arrow_at(down,.5))
+jx,jy=P(*main[-1])
+svg.append(f'<circle cx="{jx:.0f}" cy="{jy:.0f}" r="10" fill="#fff" stroke="#062a4a" stroke-width="3"/>')
+svg.append(f'<text x="{jx-18:.0f}" y="{jy+44:.0f}" text-anchor="end" font-size="25" font-weight="700" fill="#bfe6ff" stroke="#000" stroke-width="4" paint-order="stroke" stroke-opacity=".6">west branch joins</text>')
+svg.append(f'<text x="{jx+70:.0f}" y="{Ht-22:.0f}" font-size="25" font-weight="700" fill="#bfe6ff" stroke="#000" stroke-width="4" paint-order="stroke" stroke-opacity=".6">to the Daya ↓</text>')
 svg.append(f'<path d="{canal}" fill="none" stroke="#062a4a" stroke-opacity=".5" stroke-width="9"/><path d="{canal}" fill="none" stroke="#7fe0ff" stroke-width="4.5" stroke-dasharray="10 6"/>')
 mg=json.load(open('/home/claude/sv/swipe/marg2.json'))['path'];md=path(mg)
 svg.append(f'<path d="{md}" fill="none" stroke="#000" stroke-opacity=".35" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="{md}" fill="none" stroke="#ffcf5c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>')

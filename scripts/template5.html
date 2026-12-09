@@ -538,11 +538,11 @@ a:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(
   <p class="key"><svg class="icon"><use href="#i-info"/></svg><span><b>Key point:</b> the city's biggest drainage investment is going into the Gangua, right beside Satya Vihar, and road access improves by 2027–2029.</span></p>
   <figure>
     <img src="{{DR2}}" alt="Road map around the home: NH16 crossing the south-east corner of the Satya Vihar box, the stretch at the Palasuni crossing of the Gangua highlighted as being widened, the skywalk beside it, and a dense web of local lanes.">
-    <figcaption><b>Roads today and what changes.</b> 16.7&nbsp;km of road in the box, 93% local lanes. The NH16 widening is at the Palasuni bridge, 1.2&nbsp;km south.</figcaption>
+    <figcaption><b>Roads today and what changes.</b> 16.7&nbsp;km of mapped road in the box, 93% local lanes, plus 1.4&nbsp;km of lanes found only in Overture Maps (green). The NH16 widening is at the Palasuni bridge, 1.2&nbsp;km south.</figcaption>
   </figure>
   <figure>
     <img src="{{DD2}}" alt="Drain map: mapped canals in pink, elevation-derived flow paths with yellow arrows; water from 31 square kilometres reaches the Gangua beside Satya Vihar and runs south past Palasuni.">
-    <figcaption><b>Drains and which way water runs.</b> About 31&nbsp;km² of the city drains into the Gangua above Satya Vihar; it then runs south past Palasuni. The east canal is not in OpenStreetMap, so it is traced from satellite images.</figcaption>
+    <figcaption><b>Drains and which way water runs.</b> About 31&nbsp;km² of the city drains into the Gangua above Satya Vihar; it then runs south past Palasuni. Arrows show which way each mapped channel flows. The Gangua comes down past Satya Vihar's west edge, takes in a west branch just below the box, passes under NH16 and flows on to the Daya; the Kuakhai flows south-east on the far side of the embankment. The side canal to the west runs south parallel to the Gangua. The east canal is not in OpenStreetMap, so it is traced from satellite images; where it empties is not mapped.</figcaption>
   </figure>
   <figure>
     <img src="{{DS2}}" alt="Map of land by height above the nearest drain around the home: most of the Satya Vihar box within 2 metres.">
@@ -647,7 +647,7 @@ a:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(
     </div>
     <label class="hint" for="swctl">Drag to compare: 2026 on the left, the chosen year on the right</label>
     <input type="range" class="swipe-ctl" id="swctl" min="0" max="100" value="50">
-    <div class="swkey"><span><i style="background:#ff8a3d"></i>NH16</span><span><i style="background:#ffcf5c"></i>Main roads and Satya Vihar Marg 2</span><span><i style="background:#fff6d8;border:1px solid #999"></i>Longer local lanes</span><span><i style="background:#38b6ff"></i>Gangua</span><span><i style="background:repeating-linear-gradient(90deg,#7fe0ff 0 6px,transparent 6px 10px);border:1px solid #38b6ff"></i>East canal</span><span><i style="border:2px dashed #888;background:none"></i>1 km² study box</span></div>
+    <div class="swkey"><span><i style="background:#ff8a3d"></i>NH16</span><span><i style="background:#ffcf5c"></i>Main roads and Satya Vihar Marg 2</span><span><i style="background:#fff6d8;border:1px solid #999"></i>Longer local lanes</span><span><i style="background:#a6ff4d"></i>New lanes (Overture 2026)</span><span><i style="background:#38b6ff"></i>Gangua, arrows = flow</span><span><i style="background:repeating-linear-gradient(90deg,#7fe0ff 0 6px,transparent 6px 10px);border:1px solid #38b6ff"></i>East canal</span><span><i style="border:2px dashed #888;background:none"></i>1 km² study box</span></div>
     <figcaption><b>Sixteen years of change</b> around your home (red circle), from Esri's archive of satellite images. Pick an earlier year to see the area fill in step by step; switch the overlay off to see the ground alone. Roads and the Gangua are from OpenStreetMap; the east canal is not mapped there, so it is traced from the images.</figcaption>
   </figure>
   <figure>
@@ -688,7 +688,7 @@ a:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(
     <p><b>Data:</b> OpenStreetMap downloaded in December 2026, checked against Overture Maps (November 2026 release), which adds TomTom roads to OpenStreetMap.</p>
     <p><b>Method</b> (Boeing 2019, with OSMnx): streets are joined into junction-to-junction links, and junction points within 8&nbsp;m are merged so one crossing counts once. Grid order comes from the spread of link directions in 36 slices of 10°, weighted by length: 1 means all streets in four directions, 0 means every direction equally.</p>
     <p><b>Sensitivity:</b> each box was also measured shifted 250&nbsp;m in eight directions; the small figures under the grid order give that range. Patia's order swings most (0.13–0.57); Satya Vihar stays low in every position (0.17–0.28).</p>
-    <p><b>Cross-check:</b> Overture gives the same grid order to within 0.03 for every area and the same ranking. It finds more lanes in the unplanned areas (about 2&nbsp;km extra in Satya Vihar's box, from TomTom), so junction counts there are likely a little low in OpenStreetMap.</p>
+    <p><b>Cross-check:</b> Overture gives the same grid order to within 0.03 for every area and the same ranking. TomTom adds about 2&nbsp;km of road in Satya Vihar's box, 1.4&nbsp;km of it lanes OpenStreetMap lacks (shown in green on the tiles below), so junction counts there are likely a little low in OpenStreetMap.</p>
   </details>
   <div class="tablewrap">
   <table>
@@ -698,7 +698,7 @@ a:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(
   </div>
   <figure>
     <img src="{{OVERLAY}}" alt="Six satellite tiles with OpenStreetMap roads drawn in yellow: Satya Vihar and Old Town irregular, Saheed Nagar and Sailashree Vihar regular grids">
-    <figcaption><b>Street maps over satellite images,</b> one 1&nbsp;km box per area, used to check the maps are complete. Roads: OpenStreetMap (yellow).</figcaption>
+    <figcaption><b>Street maps over satellite images,</b> one 1&nbsp;km box per area, used to check the maps are complete. Yellow: OpenStreetMap roads. Green: lanes in Overture Maps (November 2026, mostly from TomTom) that OpenStreetMap does not have yet; the figure in each corner is their length inside the box.</figcaption>
   </figure>
   <a class="backtop" href="#short-h">Back to the summary</a>
 </section>

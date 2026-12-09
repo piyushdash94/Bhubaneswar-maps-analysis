@@ -28,6 +28,24 @@ for wid,(tg,refs) in ways.items():
     if 'highway' in tg: roads.append((wid,tg,x,y))
     else: water.append((wid,tg,x,y))
 LIM=((-2600,2600),(-2400,2400))
+import geopandas as _gpd,matplotlib.patheffects as PE
+# lanes found only in Overture 2026-11 (mostly TomTom), not in the OSM extract above
+newl=[]
+for _g in _gpd.read_file('/home/claude/streets2/new_lanes_home.geojson').geometry:
+    for _p in getattr(_g,'geoms',[_g]):
+        _xs,_ys=zip(*_p.coords);_x,_y=rel(_xs,_ys);newl.append((_x,_y))
+from shapely.geometry import LineString as _LS,box as _box
+newbox=sum(_LS(list(zip(x,y))).intersection(_box(-500,-500,500,500)).length for x,y in newl)/1000
+def draw_new(ax,z=2.7):
+    for x,y in newl: ax.plot(x,y,color='#a6ff4d',lw=1.8,zorder=z,solid_capstyle='round',path_effects=[PE.withStroke(linewidth=3.4,foreground='#1d3b0a')])
+WAT={wid:(tg,x,y) for wid,tg,x,y in water}
+def flow_arrows(ax,x,y,ts,col,ms=15,z=6.6):
+    L=np.concatenate([[0],np.cumsum(np.hypot(np.diff(x),np.diff(y)))])
+    for t in ts:
+        d=t*L[-1];i=min(np.searchsorted(L,d),len(x)-1);i=max(i,1)
+        x1,y1,x0,y0=x[i],y[i],x[i-1],y[i-1]
+        if not(LIM[0][0]+100<x1<LIM[0][1]-100 and LIM[1][0]+100<y1<LIM[1][1]-100): continue
+        ax.annotate('',xy=(x1,y1),xytext=(x1-(x1-x0)*0.01-(x1-x0)/max(np.hypot(x1-x0,y1-y0),1e-6),y1-(y1-y0)/max(np.hypot(x1-x0,y1-y0),1e-6)),arrowprops=dict(arrowstyle='-|>',color=col,lw=0,mutation_scale=ms,path_effects=[PE.withStroke(linewidth=2.5,foreground='white')]),zorder=z)
 inside=lambda x,y:(x>LIM[0][0])&(x<LIM[0][1])&(y>LIM[1][0])&(y<LIM[1][1])
 cls={'trunk':('#c0392b',4.2,'National highway (NH16)'),'trunk_link':('#c0392b',1.6,None),'primary':('#e67e22',2.8,'Main road'),'primary_link':('#e67e22',1.4,None),'secondary':('#f1c40f',2.2,'Secondary road'),'tertiary':('#8e8e8e',1.6,'Collector road'),'unclassified':('#b0b0b0',1.0,'Local lane'),'residential':('#b0b0b0',1.0,'Local lane'),'living_street':('#b0b0b0',1.0,None),'service':('#d0d0d0',0.6,None)}
 # road metrics
@@ -106,6 +124,7 @@ for wid,tg,x,y in sorted(roads,key=lambda r:list(cls).index(r[1].get('highway'))
     c,w,_=cls[h];ax.plot(x,y,color=c,lw=w,solid_capstyle='round',zorder=3 if h.startswith('trunk') else 2)
 for wid,tg,x,y in water:
     ax.plot(x,y,color='#2b8cbe',lw=1.4 if tg.get('waterway') in('canal','drain') else 1.0,zorder=2.5,alpha=.9)
+draw_new(ax)
 # widening stretch: NH16 within 350 m of the canal crossing
 bx,by=rel([85.8637],[20.3010])
 for wid,tg,x,y in roads:
@@ -117,11 +136,11 @@ sx,sy=rel([85.8579,85.8637],[20.2954,20.3010]);ax.plot(sx,sy,color='#7d3cff',lw=
 ax.scatter(0,0,marker='*',s=230,c='#ffcc00',edgecolor='black',zorder=9)
 ax.annotate('Palasuni bridge\n4 → 6 lanes, target Jan 2027',xy=(bx[0],by[0]),xytext=(450,-2330),fontsize=8.6,weight='semibold',arrowprops=dict(arrowstyle='->',lw=1.1),path_effects=[__import__('matplotlib.patheffects',fromlist=['x']).withStroke(linewidth=3,foreground='white')],zorder=10)
 ax.annotate('Skywalk + 3 foot\noverbridges (Jul 2026)',xy=(sx.mean(),sy.mean()),xytext=(-1250,-2330),fontsize=8.6,weight='semibold',arrowprops=dict(arrowstyle='->',lw=1.1),path_effects=[__import__('matplotlib.patheffects',fromlist=['x']).withStroke(linewidth=3,foreground='white')],zorder=10)
-ax.text(-2450,640,f'Satya Vihar box: {tot/1000:.1f} km of road,\n{narrow/tot*100:.0f}% of it local lanes',fontsize=9.2,color=HOME,weight='bold',path_effects=[__import__('matplotlib.patheffects',fromlist=['x']).withStroke(linewidth=3,foreground='white')],zorder=10)
+ax.text(-2450,640,f'Satya Vihar box: {tot/1000:.1f} km of road,\n{narrow/tot*100:.0f}% of it local lanes;\n+{newbox:.1f} km new lanes (Overture 2026)',fontsize=9.2,color=HOME,weight='bold',path_effects=[__import__('matplotlib.patheffects',fromlist=['x']).withStroke(linewidth=3,foreground='white')],zorder=10)
 ax.text(LIM[0][1]-80,LIM[1][1]-120,'Capital Region Ring Road (2028–29):\nbypasses the city, outside this map',ha='right',va='top',fontsize=8.6,weight='semibold',path_effects=[__import__('matplotlib.patheffects',fromlist=['x']).withStroke(linewidth=3,foreground='white')],zorder=10)
 street_names(ax,avoid=[(-2600,-200,550,1150),(150,2600,1700,2400),(-1400,2600,-2400,-1900)]);place_labels(ax);ax.set_xlim(*LIM[0]);ax.set_ylim(*LIM[1]);ax.set_aspect('equal');ax.set_xticks([]);ax.set_yticks([])
 ax.plot([LIM[0][0]+150,LIM[0][0]+1150],[LIM[1][0]+150]*2,color='black',lw=3);ax.text(LIM[0][0]+650,LIM[1][0]+210,'1 km',ha='center',fontsize=10.5)
-ax.legend(handles=[Line2D([],[],color='#c0392b',lw=4,label='NH16'),Line2D([],[],color='#e67e22',lw=2.8,label='Main road'),Line2D([],[],color='#f1c40f',lw=2.2,label='Secondary road'),Line2D([],[],color='#8e8e8e',lw=1.6,label='Collector road'),Line2D([],[],color='#b0b0b0',lw=1,label='Local lane'),Line2D([],[],color=TEAL,lw=8,alpha=.55,label='Stretch being widened'),Line2D([],[],color='#7d3cff',lw=3,ls='--',label='Skywalk'),Line2D([],[],color='#2b8cbe',lw=1.4,label='Canals and drains')],loc='upper center',bbox_to_anchor=(0.5,-0.01),ncol=4,fontsize=10,frameon=False)
+ax.legend(handles=[Line2D([],[],color='#c0392b',lw=4,label='NH16'),Line2D([],[],color='#e67e22',lw=2.8,label='Main road'),Line2D([],[],color='#f1c40f',lw=2.2,label='Secondary road'),Line2D([],[],color='#8e8e8e',lw=1.6,label='Collector road'),Line2D([],[],color='#b0b0b0',lw=1,label='Local lane'),Line2D([],[],color=TEAL,lw=8,alpha=.55,label='Stretch being widened'),Line2D([],[],color='#7d3cff',lw=3,ls='--',label='Skywalk'),Line2D([],[],color='#2b8cbe',lw=1.4,label='Canals and drains'),Line2D([],[],color='#a6ff4d',lw=2.4,path_effects=[PE.withStroke(linewidth=4,foreground='#1d3b0a')],label='New lanes (Overture 2026)')],loc='upper center',bbox_to_anchor=(0.5,-0.01),ncol=4,fontsize=10,frameon=False)
 ax.set_title('Roads today and the road projects within 3 km')
 fig.savefig('figs2/detail_roads.png',dpi=110,bbox_inches='tight');plt.close()
 # ---------- FIGURE 2: drains + flow
@@ -143,7 +162,7 @@ for r,c in zip(rr,cc):
     dx,dy=dirs.get(int(fd[r,c]),(0,0));x0,y0=cell_xy(r,c)
     if dx==dy==0 or not(LIM[0][0]<x0<LIM[0][1] and LIM[1][0]<y0<LIM[1][1]): continue
     qs.append((x0,y0,dx,dy))
-q=np.array(qs);ax.quiver(q[:,0],q[:,1],q[:,2],q[:,3],color='#ffd400',scale=38,width=.0045,headwidth=4,headlength=4.5,zorder=4.5,edgecolor='black',linewidth=.3)
+pass  # modelled flow arrows dropped for clarity; mapped channel arrows drawn below
 # trace route from canal beside Satya Vihar
 x0,y0=rel([85.8628],[20.3122]);c0=int((x0[0]+hx-tr.c)/tr.a);r0=int((y0[0]+hy-tr.f)/tr.e)
 w=upkm2[r0-3:r0+4,c0-3:c0+4];i,j=np.unravel_index(np.argmax(w),w.shape);r,c=r0-3+i,c0-3+j
@@ -155,22 +174,38 @@ for _ in range(400):
     if not(0<=r<fd.shape[0] and 0<=c<fd.shape[1]): break
     route.append(cell_xy(r,c))
 route=np.array(route);ax.plot(route[:,0],route[:,1],color='#ffd400',lw=3.2,zorder=5.5,path_effects=[__import__('matplotlib.patheffects',fromlist=['x']).withStroke(linewidth=5,foreground='black')])
-for wid,tg,x,y in water:
-    ax.plot(x,y,color='#ff4fa3',lw=1.6 if tg.get('waterway') in('canal','drain') else 1.1,zorder=5,alpha=.9)
+GANG=['744278062','594234968','1535665094','1535665095','746487532','1535665097','1535665096']
+for wid,(tg,x,y) in WAT.items():
+    if wid in('77349732','1446837869','77349958'): continue   # sparse river lines; the Kuakhai is shown by its own arrow below
+    big=wid in GANG
+    col='#0b57d0' if big else '#ff4fa3';lw=3.0 if big else 1.6
+    ax.plot(x,y,color=col,lw=lw,zorder=5.2,solid_capstyle='round',path_effects=[PE.withStroke(linewidth=lw+2.4,foreground='white')])
+g=WAT['744278062'];flow_arrows(ax,g[1],g[2],(.62,.72,.84,.93),'#0b57d0')
+wb=[WAT[k] for k in ('1535665094','1535665095','746487532','1535665097','1535665096')]
+wx=np.concatenate([w[1] for w in wb]);wy=np.concatenate([w[2] for w in wb]);flow_arrows(ax,wx,wy,(.35,.7,.9),'#0b57d0')
+g2=WAT['594234968'];flow_arrows(ax,g2[1],g2[2],(.03,.08,.13),'#0b57d0')
+for kk,ts in (('636960139',(.75,.88,.97)),('364407207',(.15,.4))):
+    if kk in WAT: c=WAT[kk];flow_arrows(ax,c[1],c[2],ts,'#ff4fa3',ms=12)
+c=WAT['636960139'];i=np.argmin(np.abs(c[2]-1400));ax.text(c[1][i]-120,c[2][i],'Side canal',fontsize=8.6,weight='bold',color='#c2185b',ha='right',path_effects=[PE.withStroke(linewidth=3,foreground='white')],zorder=10)
+ax.annotate('',xy=(1680,-1250),xytext=(900,350),arrowprops=dict(arrowstyle='-|>',color='#0b57d0',lw=3.2,mutation_scale=24,path_effects=[PE.withStroke(linewidth=6,foreground='white')]),zorder=7)
+ax.text(1080,-620,'Kuakhai flows\nsouth-east',fontsize=9.5,weight='bold',color='#0b3d91',rotation=-58,ha='center',va='center',path_effects=[PE.withStroke(linewidth=3,foreground='white')],zorder=10)
+ax.annotate('Gangua under NH16,\non to the Daya',xy=(6,-812),xytext=(-520,-2050),fontsize=8.6,weight='semibold',color='#0b3d91',arrowprops=dict(arrowstyle='->',lw=1.1,color='#0b3d91'),path_effects=[PE.withStroke(linewidth=3,foreground='white')],zorder=10)
+jx,jy=g[1][-1],g[2][-1];ax.scatter([jx],[jy],s=70,c='white',edgecolors='#0b57d0',linewidths=2.4,zorder=7)
+ax.annotate('West branch joins\nthe Gangua here',xy=(jx,jy),xytext=(jx-1250,jy-330),fontsize=8.6,weight='semibold',color='#0b3d91',arrowprops=dict(arrowstyle='-',lw=1,color='#0b3d91'),path_effects=[PE.withStroke(linewidth=3,foreground='white')],zorder=10)
 ec=json.load(open('/home/claude/sv/swipe/east_canal_lonlat.json'));ecx,ecy=rel([p[0] for p in ec],[p[1] for p in ec])
 ax.plot(ecx,ecy,color='#062a4a',lw=5,alpha=.6,zorder=6.2);ax.plot(ecx,ecy,color='#7fe0ff',lw=2.6,ls=(0,(4,2.5)),zorder=6.3)
-ax.annotate('East canal',xy=(ecx[4],ecy[4]),xytext=(ecx[4]+520,ecy[4]-60),fontsize=8.6,weight='semibold',color='#0b4f8a',arrowprops=dict(arrowstyle='->',lw=1.1,color='#0b4f8a'),path_effects=[__import__('matplotlib.patheffects',fromlist=['x']).withStroke(linewidth=3,foreground='white')],zorder=10)
+ax.annotate('East canal',xy=(ecx[3],ecy[3]),xytext=(ecx[3]-640,ecy[3]+280),fontsize=8.6,weight='semibold',color='#0b4f8a',arrowprops=dict(arrowstyle='->',lw=1.1,color='#0b4f8a'),path_effects=[__import__('matplotlib.patheffects',fromlist=['x']).withStroke(linewidth=3,foreground='white')],zorder=10)
 ax.add_patch(plt.Rectangle((-500,-500),1000,1000,fill=False,ec=HOME,lw=2.4,zorder=6))
 ax.scatter(0,0,marker='*',s=230,c='#ffcc00',edgecolor='black',zorder=9)
 x,y=rel([85.8628],[20.3122]);ax.scatter(x,y,s=45,c='white',edgecolor='black',zorder=8)
 ax.annotate(f"Gangua beside Satya Vihar:\n{ups['Canal beside Satya Vihar']:.0f} km² of the city drains past here",xy=(x[0],y[0]),xytext=(x[0]-2100,y[0]+600),fontsize=8.6,weight='semibold',arrowprops=dict(arrowstyle='->',lw=1.1),path_effects=[__import__('matplotlib.patheffects',fromlist=['x']).withStroke(linewidth=3,foreground='white')],zorder=10)
 ax.annotate('Elevation model: very flat,\n~0.4 m fall per km',xy=(route[min(60,len(route)-1),0],route[min(60,len(route)-1),1]),xytext=(350,-2250),fontsize=8.6,weight='semibold',arrowprops=dict(arrowstyle='->',lw=1.1),path_effects=[__import__('matplotlib.patheffects',fromlist=['x']).withStroke(linewidth=3,foreground='white')],zorder=10)
 x,y=rel([85.8637],[20.3010]);ax.scatter(x,y,s=60,marker='s',c='#00a693',edgecolor='black',zorder=8)
-ax.annotate('Gangua at Palasuni bridge:\nflows on south to the Daya',xy=(x[0],y[0]),xytext=(-2480,-1520),fontsize=8.6,weight='semibold',arrowprops=dict(arrowstyle='->',lw=1.1),path_effects=[__import__('matplotlib.patheffects',fromlist=['x']).withStroke(linewidth=3,foreground='white')],zorder=10)
-street_names(ax,fs=8.8,maxn=7,gap=1100,avoid=[(-2600,-600,-1600,-1100),(300,2000,-2400,-1900)]);place_labels(ax,fs=9.5,skip=('Palasuni',));ax.set_xlim(*LIM[0]);ax.set_ylim(*LIM[1]);ax.set_aspect('equal');ax.set_xticks([]);ax.set_yticks([])
+ax.annotate('NH16 Palasuni bridge\nover the side canal',xy=(x[0],y[0]),xytext=(-2480,-1520),fontsize=8.6,weight='semibold',arrowprops=dict(arrowstyle='->',lw=1.1),path_effects=[__import__('matplotlib.patheffects',fromlist=['x']).withStroke(linewidth=3,foreground='white')],zorder=10)
+street_names(ax,fs=8.8,maxn=7,gap=1100,avoid=[(-2600,-600,-1600,-1100),(300,2000,-2400,-1900)]);place_labels(ax,fs=9.5,skip=('Palasuni','Kuakhai River'));ax.set_xlim(*LIM[0]);ax.set_ylim(*LIM[1]);ax.set_aspect('equal');ax.set_xticks([]);ax.set_yticks([])
 ax.plot([LIM[0][0]+150,LIM[0][0]+1150],[LIM[1][0]+150]*2,color='black',lw=3);ax.text(LIM[0][0]+650,LIM[1][0]+210,'1 km',ha='center',fontsize=10.5)
 cb=fig.colorbar(im,cax=cax,orientation='horizontal');cb.set_label('Height above nearest drain (m)',fontsize=10.5);cb.ax.tick_params(labelsize=10)
-ax.legend(handles=[Line2D([],[],color='#ff4fa3',lw=1.6,label='Mapped canals and drains (OSM)'),Line2D([],[],color='#08306b',lw=2.5,label='Flow paths (width = upstream area)'),Line2D([],[],color='#ffd400',marker='>',ls='',markeredgecolor='black',label='Modelled flow direction'),Line2D([],[],color='#ffd400',lw=3.2,label='Route of water leaving the Gangua here'),Line2D([],[],color='#7fe0ff',lw=2.6,ls=(0,(4,2.5)),label='East canal (traced from images)')],loc='lower center',bbox_to_anchor=(0.5,0.0),bbox_transform=fig.transFigure,ncol=2,fontsize=8.8,frameon=False,columnspacing=1.2,handlelength=1.6,borderaxespad=0.2)
+ax.legend(handles=[Line2D([],[],color='#0b57d0',lw=3,label='Gangua, arrows = flow (OSM)'),Line2D([],[],color='#ff4fa3',lw=1.6,label='Other mapped canals and drains'),Line2D([],[],color='#08306b',lw=2.5,label='Flow paths (width = upstream area)'),Line2D([],[],color='#ffd400',lw=3.2,label='Route of water leaving the Gangua here'),Line2D([],[],color='#7fe0ff',lw=2.6,ls=(0,(4,2.5)),label='East canal (traced from images)')],loc='lower center',bbox_to_anchor=(0.5,0.0),bbox_transform=fig.transFigure,ncol=2,fontsize=8.8,frameon=False,columnspacing=1.2,handlelength=1.6,borderaxespad=0.2)
 ax.set_title('Drains and which way water runs')
 fig.savefig('figs2/detail_drains.png',dpi=200,bbox_inches='tight',pad_inches=0.04);plt.close()
 # ---------- FIGURE 3: water-level scenarios
@@ -185,13 +220,14 @@ for wid,tg,x,y in roads:
     h=tg.get('highway')
     if h in cls: ax.plot(x,y,color='#555',lw=max(.4,cls[h][1]*.45),alpha=.55,zorder=3)
 for wid,tg,x,y in water: ax.plot(x,y,color='#ff4fa3',lw=1.3,zorder=4)
+draw_new(ax,z=3.5)
 ax.add_patch(plt.Rectangle((-500,-500),1000,1000,fill=False,ec=HOME,lw=2.6,zorder=6))
 ax.scatter(0,0,marker='*',s=230,c='#ffcc00',edgecolor='black',zorder=9)
 st=json.load(open('flood/model_terrain.json'))['stage']['Satya Vihar (home)']
 ax.text(520,480,f"Inside the box:\nwithin 1 m: {st['1']*100:.0f}%\nwithin 1.5 m: {st['1.5']*100:.0f}%\nwithin 2 m: {st['2']*100:.0f}%\nwithin 3 m: {st['3']*100:.0f}%",fontsize=8.6,weight='semibold',va='top',path_effects=[__import__('matplotlib.patheffects',fromlist=['x']).withStroke(linewidth=3,foreground='white')],zorder=10)
 street_names(ax,maxn=7,gap=1100,avoid=[(500,1800,-300,900)]);place_labels(ax);ax.set_xlim(*LIM[0]);ax.set_ylim(*LIM[1]);ax.set_aspect('equal');ax.set_xticks([]);ax.set_yticks([])
 ax.plot([LIM[0][0]+150,LIM[0][0]+1150],[LIM[1][0]+150]*2,color='black',lw=3);ax.text(LIM[0][0]+650,LIM[1][0]+210,'1 km',ha='center',fontsize=10.5)
-ax.legend(handles=[Patch(color='#08306b',label='0–1 m above drain'),Patch(color='#2171b5',label='1–1.5 m'),Patch(color='#6baed6',label='1.5–2 m'),Patch(color='#c6dbef',label='2–3 m'),Patch(color='#f4f1ea',label='over 3 m')],loc='upper center',bbox_to_anchor=(0.5,-0.01),ncol=5,fontsize=10.5,frameon=False)
+ax.legend(handles=[Patch(color='#08306b',label='0–1 m above drain'),Patch(color='#2171b5',label='1–1.5 m'),Patch(color='#6baed6',label='1.5–2 m'),Patch(color='#c6dbef',label='2–3 m'),Patch(color='#f4f1ea',label='over 3 m'),Line2D([],[],color='#a6ff4d',lw=2.4,path_effects=[PE.withStroke(linewidth=4,foreground='#1d3b0a')],label='New lanes (Overture 2026)')],loc='upper center',bbox_to_anchor=(0.5,-0.01),ncol=3,fontsize=10.5,frameon=False)
 ax.set_title('What a higher or lower drain peak would reach')
 fig.savefig('figs2/detail_stage.png',dpi=110,bbox_inches='tight');plt.close()
 json.dump(dict(box_road_km=tot/1000,local_share=narrow/tot,nh_lanes=lanes_nh,bridge_len=bridge_len,upstream=ups),open('flood/detail_metrics.json','w'),indent=1)

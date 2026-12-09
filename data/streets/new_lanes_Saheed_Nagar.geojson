@@ -1,0 +1,15 @@
+{
+"type": "FeatureCollection",
+"name": "new_lanes_Saheed_Nagar",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "src": "TomTom", "class": "unknown", "len": 30.889840008759816 }, "geometry": { "type": "LineString", "coordinates": [ [ 85.8503237, 20.285453 ], [ 85.8504643, 20.2853951 ], [ 85.8505394, 20.2853448 ], [ 85.850576642057376, 20.285312929980723 ] ] } },
+{ "type": "Feature", "properties": { "src": "TomTom", "class": "unknown", "len": 60.67825286835992 }, "geometry": { "type": "LineString", "coordinates": [ [ 85.849743484851317, 20.285424152527888 ], [ 85.8503237, 20.285453 ] ] } },
+{ "type": "Feature", "properties": { "src": "TomTom", "class": "unknown", "len": 30.875338862084348 }, "geometry": { "type": "LineString", "coordinates": [ [ 85.846611814762582, 20.285814601421052 ], [ 85.84662280000002, 20.2855878 ], [ 85.846624930378042, 20.285535925320062 ] ] } },
+{ "type": "Feature", "properties": { "src": "TomTom", "class": "unknown", "len": 42.754353652926014 }, "geometry": { "type": "LineString", "coordinates": [ [ 85.849019917652569, 20.286078781531387 ], [ 85.8489623, 20.2859939 ], [ 85.8488738, 20.2858958 ], [ 85.8487826, 20.2857649 ] ] } },
+{ "type": "Feature", "properties": { "src": "TomTom", "class": "unknown", "len": 83.527660297170314 }, "geometry": { "type": "LineString", "coordinates": [ [ 85.849537792085513, 20.285675504240107 ], [ 85.8494451, 20.2856769 ], [ 85.849311, 20.2856693 ], [ 85.8492117, 20.2856844 ], [ 85.8491608, 20.2857222 ], [ 85.8491259, 20.2858706 ], [ 85.8490991, 20.2859863 ], [ 85.849083, 20.286014 ], [ 85.8490535, 20.2860492 ], [ 85.849030962020635, 20.286080088383653 ] ] } },
+{ "type": "Feature", "properties": { "src": "TomTom", "class": "unknown", "len": 47.138796738305103 }, "geometry": { "type": "LineString", "coordinates": [ [ 85.8503237, 20.285453 ], [ 85.8503141, 20.2855511 ], [ 85.8502873, 20.2856228 ], [ 85.850255, 20.2857198 ], [ 85.8502336, 20.2858681 ] ] } },
+{ "type": "Feature", "properties": { "src": "TomTom", "class": "unknown", "len": 41.861768833475743 }, "geometry": { "type": "LineString", "coordinates": [ [ 85.8503237, 20.285453 ], [ 85.8504212, 20.2855163 ], [ 85.850467, 20.2855561 ], [ 85.8505045, 20.2856015 ], [ 85.8505528, 20.2857197 ], [ 85.85056174135714, 20.285741690237803 ] ] } },
+{ "type": "Feature", "properties": { "src": "TomTom", "class": "unknown", "len": 186.90947357881134 }, "geometry": { "type": "LineString", "coordinates": [ [ 85.846079030079338, 20.288131575659289 ], [ 85.8474433, 20.2882775 ], [ 85.847859366455623, 20.288300171929599 ] ] } }
+]
+}
